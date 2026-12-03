@@ -1,11 +1,10 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+
 """
 Hospital SanaSalud - Fase 2
 generar_datos.py : genera los scripts SQL con los datos de prueba del OLTP.
 
 Uso:
-    python generar_datos.py <carpeta_con_los_3_archivos> <carpeta_de_salida>
+    python generar_datos.py
 
 Lee   : EPIDEMIOLOGIA.txt, HISTORIAS_MEDICAS.csv, POLIZAS_DE_SEGUROS.csv
 Escribe: 02_catalogos.sql
@@ -13,9 +12,9 @@ Escribe: 02_catalogos.sql
          04_datos_2_ingresos_y_servicios.sql
          05_datos_3_facturacion.sql
 
-La semilla es fija (SEED): cada ejecucion produce EXACTAMENTE los mismos datos.
+La semilla es fija: cada ejecucion produce EXACTAMENTE los mismos datos.
 
-Reglas que se respetan (informe Fase 1):
+reglas que respetan
   - Los 26 pacientes de los CSV existen en PAC (S-02) + 4 pacientes nuevos.
   - Una factura por servicio (S-07), sin pagos parciales.
   - Cliente de la factura: poliza PRINCIPAL aprobada; si no, SECUNDARIA

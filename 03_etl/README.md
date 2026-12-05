@@ -3,7 +3,11 @@
 Documento de seguimiento del ETL y de los entregables de la Fase 2.
 Marca cada casilla cuando esté completada y verificada.
 
-## Estado ejecutado (4 de diciembre de 2026, hora de Caracas)
+## Estado ejecutado (4–5 de diciembre de 2026, hora de Caracas)
+
+**Actividad 3 completada para el alcance documentado de facturación
+incremental:** fases A–J ejecutadas y evidenciadas. La reconciliación formal
+de la Actividad 4 comienza en la fase K.
 
 La carga inicial `job_01_carga_inicial.kjb` se ejecutó en Supabase y quedó
 `OK` en `etl.control_ejecucion` (id 1). Antes de la demostración incremental,
@@ -321,7 +325,7 @@ Construir y ejecutar `job_02_carga_incremental.kjb`.
   - cambiar la factura de `PENDIENTE` a `PAGADA`
   - ejecutar el incremental
   - verificar `monto_cobrado` y `monto_pendiente`
-- [ ] **J6.** Capturar ambos momentos y el registro `INCREMENTAL` en
+- [x] **J6.** Capturar ambos momentos y el registro `INCREMENTAL` en
   `etl.control_ejecucion`.
 
 ---
@@ -389,8 +393,8 @@ Construir y ejecutar `job_02_carga_incremental.kjb`.
 - [x] Conteos de los 6 hechos y 3 puentes.
 - [x] Reporte de calidad con leídos, cargados y rechazados.
 - [x] Captura de la carga inicial.
-- [ ] Captura de la carga incremental (insert y update).
-- [ ] Captura de rechazos reales.
+- [x] Captura de la carga incremental (insert y update).
+- [x] Captura de rechazos reales.
 
 ---
 

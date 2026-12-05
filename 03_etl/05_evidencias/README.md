@@ -19,6 +19,9 @@ de pendiente a pagada: cobrado **0 → 4800**, pendiente **4800 → 0**.
 
 - `incremental_antes.txt`, `incremental_despues_insert.txt`,
   `incremental_despues_update.txt`: consultas a staging, DWH y control.
+- `captura_incremental_antes.png`, `captura_incremental_despues_insert.png`,
+  `captura_incremental_despues_update.png`: capturas de las tres consultas
+  históricas, con los conteos y el cambio de la factura 1080 visibles.
 - `incremental_insert_origen.txt`, `incremental_update_origen.txt`: resultado
   de las modificaciones de prueba en OLTP.
 - `reporte_calidad_ejecucion_1.csv`, `_2.csv`, `_3.csv`, `_4.csv`: 41 métricas por cada
@@ -28,7 +31,8 @@ de pendiente a pagada: cobrado **0 → 4800**, pendiente **4800 → 0**.
 - `miembros_especiales.txt`: las 15 dimensiones con `-1` y `0`.
 - `pesos_puentes.txt`: suma de pesos cercana a 1 en cada hecho.
 - `rechazos_inicial.txt`: las cuatro líneas vacías rechazadas en la carga
-  inicial; `consulta_reporte_calidad.txt`: consulta del último control.
+  inicial; `captura_rechazos_inicial.png`: captura de esas cuatro filas;
+  `consulta_reporte_calidad.txt`: consulta del último control.
 - `../04_logs/job_01_carga_inicial.log`, `job_02_incremental_insert.log`,
   `job_02_incremental_update.log`, `job_02_reconciliar_tras_spoon.log`:
   ejecución de Kitchen sin errores.

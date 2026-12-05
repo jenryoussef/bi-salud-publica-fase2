@@ -1,0 +1,91 @@
+2026/12/04 23:31:46 - Pan - Logging is at level : Basic
+2026/12/04 23:31:46 - Pan - Start of run.
+2026/12/04 23:31:46 - trans_01_extraer_oltp - Dispatching started for transformation [trans_01_extraer_oltp]
+2026/12/04 23:31:48 - Salida Tabla medicamento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:48 - Salida Tabla personal.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:48 - Salida  intervencion personal.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:48 - Salida Tabla area.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:49 - Salida  tratamiento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:49 - Salida Tabla intervencion.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:50 - Salida  facturacion.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:51 - Salida Tabla clinico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:51 - Salida  tratamiento medicamento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:51 - Salida Tabla paciente.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:52 - Salida  efecto secundario.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:52 - Salida Tabla medico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:52 - Salida diagnostico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:53 - Salida intervencion medico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:53 - Entrada  intervencion personal.0 - Finished reading query, closing connection
+2026/12/04 23:31:53 - Entrada  intervencion medico.0 - Finished reading query, closing connection
+2026/12/04 23:31:53 - Entrada  tratamiento medicamento.0 - Finished reading query, closing connection
+2026/12/04 23:31:53 - Entrada Tabla clinico.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada Tabla area.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada Tabla medico.0 - Finished reading query, closing connection2026/12/04 23:31:54 - Entrada Tabla intervencion.0 - Finished reading query, closing connection
+
+2026/12/04 23:31:54 - Entrada  efecto secundario.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada Tabla personal.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada Tabla paciente.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada  diagnostico.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada Tabla medicamento.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada  tratamiento.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada  intervencion personal.0 - Finished processing (I=113, O=0, R=0, W=113, U=0, E=0)
+2026/12/04 23:31:54 - Entrada  intervencion medico.0 - Finished processing (I=82, O=0, R=0, W=82, U=0, E=0)
+2026/12/04 23:31:54 - Entrada  tratamiento medicamento.0 - Finished processing (I=211, O=0, R=0, W=211, U=0, E=0)
+2026/12/04 23:31:54 - Entrada Tabla clinico.0 - Finished processing (I=64, O=0, R=0, W=64, U=0, E=0)
+2026/12/04 23:31:54 - Entrada Tabla area.0 - Finished processing (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/04 23:31:54 - Entrada Tabla medico.0 - Finished processing (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/04 23:31:54 - Entrada  facturacion.0 - Finished reading query, closing connection
+2026/12/04 23:31:54 - Entrada Tabla intervencion.0 - Finished processing (I=60, O=0, R=0, W=60, U=0, E=0)
+2026/12/04 23:31:54 - Entrada Tabla personal.0 - Finished processing (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/04 23:31:54 - Entrada Tabla paciente.0 - Finished processing (I=30, O=0, R=0, W=30, U=0, E=0)
+2026/12/04 23:31:54 - Entrada  efecto secundario.0 - Finished processing (I=40, O=0, R=0, W=40, U=0, E=0)
+2026/12/04 23:31:54 - Entrada Tabla medicamento.0 - Finished processing (I=20, O=0, R=0, W=20, U=0, E=0)
+2026/12/04 23:31:54 - Entrada  tratamiento.0 - Finished processing (I=120, O=0, R=0, W=120, U=0, E=0)
+2026/12/04 23:31:54 - Entrada  diagnostico.0 - Finished processing (I=120, O=0, R=0, W=120, U=0, E=0)
+2026/12/04 23:31:54 - Entrada  facturacion.0 - Finished processing (I=300, O=0, R=0, W=300, U=0, E=0)
+2026/12/04 23:31:54 - Salida  intervencion personal.0 - Finished processing (I=0, O=113, R=113, W=113, U=0, E=0)
+2026/12/04 23:31:54 - Salida  efecto secundario.0 - Finished processing (I=0, O=40, R=40, W=40, U=0, E=0)
+2026/12/04 23:31:54 - Salida Tabla medico.0 - Finished processing (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/04 23:31:54 - Salida Tabla personal.0 - Finished processing (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/04 23:31:54 - Salida  tratamiento medicamento.0 - Finished processing (I=0, O=211, R=211, W=211, U=0, E=0)
+2026/12/04 23:31:54 - Salida Tabla medicamento.0 - Finished processing (I=0, O=20, R=20, W=20, U=0, E=0)
+2026/12/04 23:31:54 - Salida Tabla paciente.0 - Finished processing (I=0, O=30, R=30, W=30, U=0, E=0)
+2026/12/04 23:31:54 - Salida Tabla clinico.0 - Finished processing (I=0, O=64, R=64, W=64, U=0, E=0)
+2026/12/04 23:31:55 - Salida diagnostico.0 - Finished processing (I=0, O=120, R=120, W=120, U=0, E=0)
+2026/12/04 23:31:55 - Salida Tabla area.0 - Finished processing (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/04 23:31:55 - Salida Tabla intervencion.0 - Finished processing (I=0, O=60, R=60, W=60, U=0, E=0)
+2026/12/04 23:31:55 - Salida intervencion medico.0 - Finished processing (I=0, O=82, R=82, W=82, U=0, E=0)
+2026/12/04 23:31:55 - Salida  tratamiento.0 - Finished processing (I=0, O=120, R=120, W=120, U=0, E=0)
+2026/12/04 23:31:55 - Salida  facturacion.0 - Finished processing (I=0, O=300, R=300, W=300, U=0, E=0)
+2026/12/04 23:31:55 - Pan - Finished!
+2026/12/04 23:31:55 - Pan - Start=2026/12/04 23:31:46.791, Stop=2026/12/04 23:31:55.887
+2026/12/04 23:31:55 - Pan - Processing ended after 9 seconds.
+2026/12/04 23:31:55 - trans_01_extraer_oltp -  
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada Tabla paciente.0 ended successfully, processed 30 lines. ( 3 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida Tabla paciente.0 ended successfully, processed 30 lines. ( 3 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada Tabla medico.0 ended successfully, processed 10 lines. ( 1 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida Tabla medico.0 ended successfully, processed 10 lines. ( 1 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada Tabla personal.0 ended successfully, processed 10 lines. ( 1 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida Tabla personal.0 ended successfully, processed 10 lines. ( 1 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada Tabla area.0 ended successfully, processed 10 lines. ( 1 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida Tabla area.0 ended successfully, processed 10 lines. ( 1 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada Tabla clinico.0 ended successfully, processed 64 lines. ( 7 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida Tabla clinico.0 ended successfully, processed 64 lines. ( 7 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada Tabla medicamento.0 ended successfully, processed 20 lines. ( 2 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida Tabla medicamento.0 ended successfully, processed 20 lines. ( 2 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada  facturacion.0 ended successfully, processed 300 lines. ( 33 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida  facturacion.0 ended successfully, processed 300 lines. ( 33 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada Tabla intervencion.0 ended successfully, processed 60 lines. ( 6 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida Tabla intervencion.0 ended successfully, processed 60 lines. ( 6 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada  intervencion medico.0 ended successfully, processed 82 lines. ( 9 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida intervencion medico.0 ended successfully, processed 82 lines. ( 9 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada  intervencion personal.0 ended successfully, processed 113 lines. ( 12 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida  intervencion personal.0 ended successfully, processed 113 lines. ( 12 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada  diagnostico.0 ended successfully, processed 120 lines. ( 13 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida diagnostico.0 ended successfully, processed 120 lines. ( 13 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada  tratamiento.0 ended successfully, processed 120 lines. ( 13 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida  tratamiento.0 ended successfully, processed 120 lines. ( 13 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada  tratamiento medicamento.0 ended successfully, processed 211 lines. ( 23 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida  tratamiento medicamento.0 ended successfully, processed 211 lines. ( 23 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Entrada  efecto secundario.0 ended successfully, processed 40 lines. ( 4 lines/s)
+2026/12/04 23:31:55 - trans_01_extraer_oltp - Step Salida  efecto secundario.0 ended successfully, processed 40 lines. ( 4 lines/s)

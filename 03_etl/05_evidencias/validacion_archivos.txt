@@ -1,0 +1,74 @@
+              tabla              | filas 
+---------------------------------+-------
+ stg_ext_polizas                 |    26
+ stg_ext_historias_medicas       |    26
+ stg_ext_registro_epidemiologico |     7
+(3 rows)
+
+ filas | min_nro | max_nro | nros_distintos | sin_cedula | cobertura_con_punto 
+-------+---------+---------+----------------+------------+---------------------
+    26 |       1 |      26 |             26 |          0 |                   0
+(1 row)
+
+ nro_poliza | cedula_paciente |   empresa    | tipo_poliza | cobertura | aprobada 
+------------+-----------------+--------------+-------------+-----------+----------
+ 1          | 20364201        | QUALITAS     | PRINCIPAL   | 10000     | SI
+ 2          | 20364202        | CONSTITUCION | PRINCIPAL   | 20000     | SI
+ 3          | 20364203        | VENEZOLANA   | SECUNDARIA  | 30000     | SI
+ 4          | 20364204        | MERCANTIL    | SECUNDARIA  | 50000     | NO
+ 5          | 20364205        | CARACAS      | PRINCIPAL   | 60000     | SI
+(5 rows)
+
+ filas | fechas_nulas | fechas_iso | sin_tension 
+-------+--------------+------------+-------------
+    26 |           12 |         14 |           0
+(1 row)
+
+ nro_historia | cedula_paciente | fecha_historia | peso_actual | peso_ideal | tension | fumador | prob_respiratorio 
+--------------+-----------------+----------------+-------------+------------+---------+---------+-------------------
+ 1            | 20364201        | 2014-09-12     | 123         | 80         | 100/60  | NO      | SI
+ 2            | 20364202        | 2014-09-13     | 124         | 81         | 120/70  | NO      | SI
+ 3            | 20364203        | 2014-09-14     | 125         | 82         | 100/80  | SI      | SI
+ 4            | 20364204        | 2014-09-15     | 126         | 83         | 130/80  | NO      | SI
+ 5            | 20364205        | 2014-09-16     | 127         | 84         | 111/75  | SI      | SI
+(5 rows)
+
+ filas | nros_distintos | cantidad_habi_no_numerica | cant_casos_no_numerico | sin_fecha_registro 
+-------+----------------+---------------------------+------------------------+--------------------
+     7 |              7 |                         0 |                      0 |                  7
+(1 row)
+
+ num_registroe |   estado   | cantidad_habi |   enfermedad    | cant_casos | situacion_actual | fecha_registro 
+---------------+------------+---------------+-----------------+------------+------------------+----------------
+ 1             | Amazonas   | 2565          | EBOLA           | 12         | ALARMA           | 
+ 2             | Anzoátegui | 1211          | FIEBRE AMARILLA | 20         | EXITO            | 
+ 3             | Apure      | 324400        | EBOLA           | 2          | ALARMA           | 
+ 4             | Sucre      | 222230        | CHIKUNGUÑA      | 10         | EXITO            | 
+ 5             | Vargas     | 212213        | CHIKUNGUÑA      | 30         | ALARMA           | 
+ 6             | Yaracuy    | 1241          | EBOLA           | 1          | ALARMA           | 
+ 7             | Zulia      | 521872        | ASMA            | 10         | CONTROLADO       | 
+(7 rows)
+
+   enfermedad    | filas 
+-----------------+-------
+ ASMA            |     1
+ CHIKUNGUÑA      |     2
+ EBOLA           |     3
+ FIEBRE AMARILLA |     1
+(4 rows)
+
+ polizas_alineadas 
+-------------------
+                26
+(1 row)
+
+ historias_alineadas 
+---------------------
+                  26
+(1 row)
+
+ tablas_staging 
+----------------
+             17
+(1 row)
+

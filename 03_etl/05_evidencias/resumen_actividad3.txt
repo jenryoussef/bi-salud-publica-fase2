@@ -1,0 +1,57 @@
+ esquema | tablas 
+---------+--------
+ dwh     |     25
+ etl     |      4
+ staging |     17
+(3 rows)
+
+               objeto               | filas 
+------------------------------------+-------
+ dwh.bridge_intervencion_medico     |    82
+ dwh.bridge_intervencion_personal   |   113
+ dwh.bridge_tratamiento_medicamento |   211
+ dwh.dim_area                       |    12
+ dwh.dim_diagnostico                |    32
+ dwh.dim_estado_factura             |     4
+ dwh.dim_historia_medica            |    28
+ dwh.dim_intervencion               |    16
+ dwh.dim_medicamento                |    22
+ dwh.dim_medico                     |    12
+ dwh.dim_paciente                   |    32
+ dwh.dim_personal_sanit             |    12
+ dwh.dim_poliza                     |    28
+ dwh.dim_proveedor                  |    12
+ dwh.dim_registro_epidemiologico    |     9
+ dwh.dim_riesgo                     |     5
+ dwh.dim_tiempo                     |  6210
+ dwh.dim_tipo_servicio              |     5
+ dwh.dim_tratamiento                |    14
+ dwh.fact_diagnostico               |   121
+ dwh.fact_efecto_secundario         |    40
+ dwh.fact_epidemiologia             |     7
+ dwh.fact_facturacion               |   301
+ dwh.fact_intervencion              |    60
+ dwh.fact_tratamiento               |   120
+ staging.epidemiologia              |     7
+ staging.historias                  |    26
+ staging.polizas                    |    26
+(28 rows)
+
+        control         | valor 
+------------------------+-------
+ ambulancia_desconocida |     3
+ dias_tratamiento       |  2532
+ egreso_nulo_dwh        |   240
+ egreso_nulo_staging    |   240
+ historias_fecha_nula   |    12
+ historias_iso          |    14
+ jobs_ok                |     8
+ rechazos_inicial       |     4
+(8 rows)
+
+ numero_factura | tipo_pagador | monto_egreso | monto_cobrado | monto_pendiente | monto_cubierto_seguro | sk_dim_fecha_pago | sk_dim_fecha_vencimiento 
+----------------+--------------+--------------+---------------+-----------------+-----------------------+-------------------+--------------------------
+           1080 | PERSONA      |      2508.59 |       4800.00 |            0.00 |                  0.00 |          20261205 |                 20260405
+           1301 | ASEGURADORA  |       200.00 |          0.00 |          500.00 |                500.00 |          19000101 |                 20270104
+(2 rows)
+

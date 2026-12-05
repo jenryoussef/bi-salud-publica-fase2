@@ -1,0 +1,9 @@
+dwh.fact_diagnostico|120
+dwh.fact_facturacion|300
+factura_1080_cobrado|0.00
+factura_1080_estado|PENDIENTE
+factura_1080_pendiente|4800.00
+factura_1301_estado|AUSENTE
+staging.diagnostico|120
+staging.facturacion|300
+1|INICIAL|OK|1253|1249|4|2026-12-05 03:37:17.442216+00|2026-12-05 03:39:57.178425+00|Calidad: 4 rechazadas, 3 NI de ambulancia, 12 fechas vacias; 0 tablas bajo el minimo inicial

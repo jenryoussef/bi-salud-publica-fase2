@@ -1,0 +1,61 @@
+2026/12/04 23:58:15 - Spoon - Transformaci�n abierta.
+2026/12/04 23:58:15 - Spoon - Ejecutando transformaci�n [trans_01_extraer_oltp]...
+2026/12/04 23:58:15 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2026/12/04 23:58:15 - trans_01_extraer_oltp - Iniciado despacho de la transformaci�n [trans_01_extraer_oltp]
+2026/12/04 23:58:17 - Salida Tabla medicamento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:17 - Salida intervencion medico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:17 - Salida diagnostico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:17 - Salida  facturacion.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:18 - Salida Tabla personal.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:18 - Salida Tabla clinico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:18 - Salida Tabla paciente.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:19 - Salida  efecto secundario.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:19 - Salida Tabla area.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:19 - Salida  tratamiento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:19 - Salida Tabla intervencion.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:22 - Salida  tratamiento medicamento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:22 - Salida Tabla medico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:22 - Salida  intervencion personal.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:58:22 - Entrada  tratamiento medicamento.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada  intervencion medico.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla clinico.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada  intervencion personal.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla area.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla medicamento.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada  efecto secundario.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla intervencion.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada  diagnostico.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla paciente.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla medico.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla personal.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada  tratamiento medicamento.0 - Procesamiento finalizado (I=211, O=0, R=0, W=211, U=0, E=0)
+2026/12/04 23:58:22 - Entrada  tratamiento.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada  intervencion medico.0 - Procesamiento finalizado (I=82, O=0, R=0, W=82, U=0, E=0)
+2026/12/04 23:58:22 - Entrada Tabla clinico.0 - Procesamiento finalizado (I=64, O=0, R=0, W=64, U=0, E=0)
+2026/12/04 23:58:22 - Entrada  intervencion personal.0 - Procesamiento finalizado (I=113, O=0, R=0, W=113, U=0, E=0)
+2026/12/04 23:58:22 - Entrada  facturacion.0 - Finished reading query, closing connection
+2026/12/04 23:58:22 - Entrada Tabla area.0 - Procesamiento finalizado (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/04 23:58:22 - Entrada Tabla medicamento.0 - Procesamiento finalizado (I=20, O=0, R=0, W=20, U=0, E=0)
+2026/12/04 23:58:22 - Entrada  efecto secundario.0 - Procesamiento finalizado (I=40, O=0, R=0, W=40, U=0, E=0)
+2026/12/04 23:58:22 - Entrada Tabla intervencion.0 - Procesamiento finalizado (I=60, O=0, R=0, W=60, U=0, E=0)
+2026/12/04 23:58:22 - Entrada  diagnostico.0 - Procesamiento finalizado (I=121, O=0, R=0, W=121, U=0, E=0)
+2026/12/04 23:58:22 - Entrada Tabla paciente.0 - Procesamiento finalizado (I=30, O=0, R=0, W=30, U=0, E=0)
+2026/12/04 23:58:23 - Entrada Tabla medico.0 - Procesamiento finalizado (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/04 23:58:23 - Entrada Tabla personal.0 - Procesamiento finalizado (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/04 23:58:23 - Entrada  tratamiento.0 - Procesamiento finalizado (I=120, O=0, R=0, W=120, U=0, E=0)
+2026/12/04 23:58:23 - Salida intervencion medico.0 - Procesamiento finalizado (I=0, O=82, R=82, W=82, U=0, E=0)
+2026/12/04 23:58:23 - Entrada  facturacion.0 - Procesamiento finalizado (I=301, O=0, R=0, W=301, U=0, E=0)
+2026/12/04 23:58:23 - Salida Tabla clinico.0 - Procesamiento finalizado (I=0, O=64, R=64, W=64, U=0, E=0)
+2026/12/04 23:58:23 - Salida  tratamiento medicamento.0 - Procesamiento finalizado (I=0, O=211, R=211, W=211, U=0, E=0)
+2026/12/04 23:58:23 - Salida Tabla medicamento.0 - Procesamiento finalizado (I=0, O=20, R=20, W=20, U=0, E=0)
+2026/12/04 23:58:23 - Salida Tabla area.0 - Procesamiento finalizado (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/04 23:58:23 - Salida  efecto secundario.0 - Procesamiento finalizado (I=0, O=40, R=40, W=40, U=0, E=0)
+2026/12/04 23:58:23 - Salida  intervencion personal.0 - Procesamiento finalizado (I=0, O=113, R=113, W=113, U=0, E=0)
+2026/12/04 23:58:23 - Salida Tabla personal.0 - Procesamiento finalizado (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/04 23:58:23 - Salida Tabla medico.0 - Procesamiento finalizado (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/04 23:58:23 - Salida Tabla paciente.0 - Procesamiento finalizado (I=0, O=30, R=30, W=30, U=0, E=0)
+2026/12/04 23:58:23 - Salida diagnostico.0 - Procesamiento finalizado (I=0, O=121, R=121, W=121, U=0, E=0)
+2026/12/04 23:58:23 - Salida Tabla intervencion.0 - Procesamiento finalizado (I=0, O=60, R=60, W=60, U=0, E=0)
+2026/12/04 23:58:23 - Salida  tratamiento.0 - Procesamiento finalizado (I=0, O=120, R=120, W=120, U=0, E=0)
+2026/12/04 23:58:24 - Salida  facturacion.0 - Procesamiento finalizado (I=0, O=301, R=301, W=301, U=0, E=0)
+2026/12/04 23:58:24 - Spoon - La transformaci�n ha finalizado!!

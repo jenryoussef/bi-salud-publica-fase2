@@ -1,0 +1,1265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transformation>
+  <info>
+    <name>trans_03_limpieza_y_calidad</name>
+    <description/>
+    <extended_description/>
+    <trans_version/>
+    <trans_type>Normal</trans_type>
+    <directory>/</directory>
+    <parameters>
+    </parameters>
+    <log>
+      <trans-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <size_limit_lines/>
+        <interval/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>TRANSNAME</id>
+          <enabled>Y</enabled>
+          <name>TRANSNAME</name>
+        </field>
+        <field>
+          <id>STATUS</id>
+          <enabled>Y</enabled>
+          <name>STATUS</name>
+        </field>
+        <field>
+          <id>LINES_READ</id>
+          <enabled>Y</enabled>
+          <name>LINES_READ</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_WRITTEN</id>
+          <enabled>Y</enabled>
+          <name>LINES_WRITTEN</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_UPDATED</id>
+          <enabled>Y</enabled>
+          <name>LINES_UPDATED</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_INPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_INPUT</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_OUTPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_OUTPUT</name>
+          <subject/>
+        </field>
+        <field>
+          <id>LINES_REJECTED</id>
+          <enabled>Y</enabled>
+          <name>LINES_REJECTED</name>
+          <subject/>
+        </field>
+        <field>
+          <id>ERRORS</id>
+          <enabled>Y</enabled>
+          <name>ERRORS</name>
+        </field>
+        <field>
+          <id>STARTDATE</id>
+          <enabled>Y</enabled>
+          <name>STARTDATE</name>
+        </field>
+        <field>
+          <id>ENDDATE</id>
+          <enabled>Y</enabled>
+          <name>ENDDATE</name>
+        </field>
+        <field>
+          <id>LOGDATE</id>
+          <enabled>Y</enabled>
+          <name>LOGDATE</name>
+        </field>
+        <field>
+          <id>DEPDATE</id>
+          <enabled>Y</enabled>
+          <name>DEPDATE</name>
+        </field>
+        <field>
+          <id>REPLAYDATE</id>
+          <enabled>Y</enabled>
+          <name>REPLAYDATE</name>
+        </field>
+        <field>
+          <id>LOG_FIELD</id>
+          <enabled>Y</enabled>
+          <name>LOG_FIELD</name>
+        </field>
+        <field>
+          <id>EXECUTING_SERVER</id>
+          <enabled>N</enabled>
+          <name>EXECUTING_SERVER</name>
+        </field>
+        <field>
+          <id>EXECUTING_USER</id>
+          <enabled>N</enabled>
+          <name>EXECUTING_USER</name>
+        </field>
+        <field>
+          <id>CLIENT</id>
+          <enabled>N</enabled>
+          <name>CLIENT</name>
+        </field>
+      </trans-log-table>
+      <perf-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <interval/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>SEQ_NR</id>
+          <enabled>Y</enabled>
+          <name>SEQ_NR</name>
+        </field>
+        <field>
+          <id>LOGDATE</id>
+          <enabled>Y</enabled>
+          <name>LOGDATE</name>
+        </field>
+        <field>
+          <id>TRANSNAME</id>
+          <enabled>Y</enabled>
+          <name>TRANSNAME</name>
+        </field>
+        <field>
+          <id>STEPNAME</id>
+          <enabled>Y</enabled>
+          <name>STEPNAME</name>
+        </field>
+        <field>
+          <id>STEP_COPY</id>
+          <enabled>Y</enabled>
+          <name>STEP_COPY</name>
+        </field>
+        <field>
+          <id>LINES_READ</id>
+          <enabled>Y</enabled>
+          <name>LINES_READ</name>
+        </field>
+        <field>
+          <id>LINES_WRITTEN</id>
+          <enabled>Y</enabled>
+          <name>LINES_WRITTEN</name>
+        </field>
+        <field>
+          <id>LINES_UPDATED</id>
+          <enabled>Y</enabled>
+          <name>LINES_UPDATED</name>
+        </field>
+        <field>
+          <id>LINES_INPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_INPUT</name>
+        </field>
+        <field>
+          <id>LINES_OUTPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_OUTPUT</name>
+        </field>
+        <field>
+          <id>LINES_REJECTED</id>
+          <enabled>Y</enabled>
+          <name>LINES_REJECTED</name>
+        </field>
+        <field>
+          <id>ERRORS</id>
+          <enabled>Y</enabled>
+          <name>ERRORS</name>
+        </field>
+        <field>
+          <id>INPUT_BUFFER_ROWS</id>
+          <enabled>Y</enabled>
+          <name>INPUT_BUFFER_ROWS</name>
+        </field>
+        <field>
+          <id>OUTPUT_BUFFER_ROWS</id>
+          <enabled>Y</enabled>
+          <name>OUTPUT_BUFFER_ROWS</name>
+        </field>
+      </perf-log-table>
+      <channel-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>LOG_DATE</id>
+          <enabled>Y</enabled>
+          <name>LOG_DATE</name>
+        </field>
+        <field>
+          <id>LOGGING_OBJECT_TYPE</id>
+          <enabled>Y</enabled>
+          <name>LOGGING_OBJECT_TYPE</name>
+        </field>
+        <field>
+          <id>OBJECT_NAME</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_NAME</name>
+        </field>
+        <field>
+          <id>OBJECT_COPY</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_COPY</name>
+        </field>
+        <field>
+          <id>REPOSITORY_DIRECTORY</id>
+          <enabled>Y</enabled>
+          <name>REPOSITORY_DIRECTORY</name>
+        </field>
+        <field>
+          <id>FILENAME</id>
+          <enabled>Y</enabled>
+          <name>FILENAME</name>
+        </field>
+        <field>
+          <id>OBJECT_ID</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_ID</name>
+        </field>
+        <field>
+          <id>OBJECT_REVISION</id>
+          <enabled>Y</enabled>
+          <name>OBJECT_REVISION</name>
+        </field>
+        <field>
+          <id>PARENT_CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>PARENT_CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>ROOT_CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>ROOT_CHANNEL_ID</name>
+        </field>
+      </channel-log-table>
+      <step-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>LOG_DATE</id>
+          <enabled>Y</enabled>
+          <name>LOG_DATE</name>
+        </field>
+        <field>
+          <id>TRANSNAME</id>
+          <enabled>Y</enabled>
+          <name>TRANSNAME</name>
+        </field>
+        <field>
+          <id>STEPNAME</id>
+          <enabled>Y</enabled>
+          <name>STEPNAME</name>
+        </field>
+        <field>
+          <id>STEP_COPY</id>
+          <enabled>Y</enabled>
+          <name>STEP_COPY</name>
+        </field>
+        <field>
+          <id>LINES_READ</id>
+          <enabled>Y</enabled>
+          <name>LINES_READ</name>
+        </field>
+        <field>
+          <id>LINES_WRITTEN</id>
+          <enabled>Y</enabled>
+          <name>LINES_WRITTEN</name>
+        </field>
+        <field>
+          <id>LINES_UPDATED</id>
+          <enabled>Y</enabled>
+          <name>LINES_UPDATED</name>
+        </field>
+        <field>
+          <id>LINES_INPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_INPUT</name>
+        </field>
+        <field>
+          <id>LINES_OUTPUT</id>
+          <enabled>Y</enabled>
+          <name>LINES_OUTPUT</name>
+        </field>
+        <field>
+          <id>LINES_REJECTED</id>
+          <enabled>Y</enabled>
+          <name>LINES_REJECTED</name>
+        </field>
+        <field>
+          <id>ERRORS</id>
+          <enabled>Y</enabled>
+          <name>ERRORS</name>
+        </field>
+        <field>
+          <id>LOG_FIELD</id>
+          <enabled>N</enabled>
+          <name>LOG_FIELD</name>
+        </field>
+      </step-log-table>
+      <metrics-log-table>
+        <connection/>
+        <schema/>
+        <table/>
+        <timeout_days/>
+        <field>
+          <id>ID_BATCH</id>
+          <enabled>Y</enabled>
+          <name>ID_BATCH</name>
+        </field>
+        <field>
+          <id>CHANNEL_ID</id>
+          <enabled>Y</enabled>
+          <name>CHANNEL_ID</name>
+        </field>
+        <field>
+          <id>LOG_DATE</id>
+          <enabled>Y</enabled>
+          <name>LOG_DATE</name>
+        </field>
+        <field>
+          <id>METRICS_DATE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_DATE</name>
+        </field>
+        <field>
+          <id>METRICS_CODE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_CODE</name>
+        </field>
+        <field>
+          <id>METRICS_DESCRIPTION</id>
+          <enabled>Y</enabled>
+          <name>METRICS_DESCRIPTION</name>
+        </field>
+        <field>
+          <id>METRICS_SUBJECT</id>
+          <enabled>Y</enabled>
+          <name>METRICS_SUBJECT</name>
+        </field>
+        <field>
+          <id>METRICS_TYPE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_TYPE</name>
+        </field>
+        <field>
+          <id>METRICS_VALUE</id>
+          <enabled>Y</enabled>
+          <name>METRICS_VALUE</name>
+        </field>
+      </metrics-log-table>
+    </log>
+    <maxdate>
+      <connection/>
+      <table/>
+      <field/>
+      <offset>0.0</offset>
+      <maxdiff>0.0</maxdiff>
+    </maxdate>
+    <size_rowset>10000</size_rowset>
+    <sleep_time_empty>50</sleep_time_empty>
+    <sleep_time_full>50</sleep_time_full>
+    <unique_connections>N</unique_connections>
+    <feedback_shown>Y</feedback_shown>
+    <feedback_size>50000</feedback_size>
+    <using_thread_priorities>Y</using_thread_priorities>
+    <shared_objects_file/>
+    <capture_step_performance>N</capture_step_performance>
+    <step_performance_capturing_delay>1000</step_performance_capturing_delay>
+    <step_performance_capturing_size_limit>100</step_performance_capturing_size_limit>
+    <dependencies>
+    </dependencies>
+    <partitionschemas>
+    </partitionschemas>
+    <slaveservers>
+    </slaveservers>
+    <clusterschemas>
+    </clusterschemas>
+    <created_user>-</created_user>
+    <created_date>2026/12/04 21:05:18.234</created_date>
+    <modified_user>-</modified_user>
+    <modified_date>2026/12/04 21:05:18.234</modified_date>
+    <key_for_session_key>H4sIAAAAAAAAAAMAAAAAAAAAAAA=</key_for_session_key>
+    <is_key_private>N</is_key_private>
+  </info>
+  <notepads>
+  </notepads>
+  <connection>
+    <name>supabase_SWH</name>
+    <server>aws-1-eu-west-1.pooler.supabase.com</server>
+    <type>POSTGRESQL</type>
+    <access>Native</access>
+    <database>postgres</database>
+    <port>6543</port>
+    <username>postgres.vztveyxdzlyaiyaqdgpo</username>
+    <password>Encrypted 2be98afc86ac08091bb16a37b8cc2fd8b</password>
+    <servername/>
+    <data_tablespace/>
+    <index_tablespace/>
+    <attributes>
+      <attribute>
+        <code>EXTRA_OPTION_POSTGRESQL.prepareThreshold</code>
+        <attribute>0</attribute>
+      </attribute>
+      <attribute>
+        <code>EXTRA_OPTION_POSTGRESQL.sslmode</code>
+        <attribute>require</attribute>
+      </attribute>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_LOWERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>FORCE_IDENTIFIERS_TO_UPPERCASE</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>IS_CLUSTERED</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>PORT_NUMBER</code>
+        <attribute>6543</attribute>
+      </attribute>
+      <attribute>
+        <code>PRESERVE_RESERVED_WORD_CASE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>QUOTE_ALL_FIELDS</code>
+        <attribute>N</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_BOOLEAN_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>SUPPORTS_TIMESTAMP_DATA_TYPE</code>
+        <attribute>Y</attribute>
+      </attribute>
+      <attribute>
+        <code>USE_POOLING</code>
+        <attribute>N</attribute>
+      </attribute>
+    </attributes>
+  </connection>
+  <order>
+    <hop>
+      <from>Leer polizas para rechazos</from>
+      <to>Detectar cedula vacia</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Detectar cedula vacia</from>
+      <to>Registrar linea vacia</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Detectar cedula vacia</from>
+      <to>Descartar fila valida</to>
+      <enabled>Y</enabled>
+    </hop>
+    <hop>
+      <from>Registrar linea vacia</from>
+      <to>Guardar rechazo</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <step>
+    <name>Descartar fila valida</name>
+    <type>Dummy</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>368</xloc>
+      <yloc>240</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Detectar cedula vacia</name>
+    <type>FilterRows</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <send_true_to>Descartar fila valida</send_true_to>
+    <send_false_to>Registrar linea vacia</send_false_to>
+    <compare>
+      <condition>
+        <negated>N</negated>
+        <conditions>
+          <condition>
+            <negated>N</negated>
+            <leftvalue>cedula_paciente</leftvalue>
+            <function>IS NOT NULL</function>
+            <rightvalue>cedula_paciente</rightvalue>
+          </condition>
+          <condition>
+            <negated>N</negated>
+            <operator>AND</operator>
+            <leftvalue>cedula_paciente</leftvalue>
+            <function>&lt;></function>
+            <rightvalue/>
+            <value>
+              <name>constant</name>
+              <type>String</type>
+              <text>""</text>
+              <length>-1</length>
+              <precision>-1</precision>
+              <isnull>N</isnull>
+              <mask/>
+            </value>
+          </condition>
+        </conditions>
+      </condition>
+    </compare>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>208</xloc>
+      <yloc>304</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Guardar rechazo</name>
+    <type>ExecSQLRow</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <commit>1</commit>
+    <connection>supabase_SWH</connection>
+    <sql_field>sql_rechazo</sql_field>
+    <insert_field/>
+    <update_field/>
+    <delete_field/>
+    <read_field/>
+    <sqlFromfile>N</sqlFromfile>
+    <sendOneStatement>Y</sendOneStatement>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>480</xloc>
+      <yloc>304</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Leer polizas para rechazos</name>
+    <type>TextFileInput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <accept_filenames>N</accept_filenames>
+    <passing_through_fields>N</passing_through_fields>
+    <accept_field/>
+    <accept_stepname/>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_breaks>N</enclosure_breaks>
+    <escapechar/>
+    <header>Y</header>
+    <nr_headerlines>1</nr_headerlines>
+    <footer>N</footer>
+    <nr_footerlines>1</nr_footerlines>
+    <line_wrapped>N</line_wrapped>
+    <nr_wraps>1</nr_wraps>
+    <layout_paged>N</layout_paged>
+    <nr_lines_per_page>80</nr_lines_per_page>
+    <nr_lines_doc_header>0</nr_lines_doc_header>
+    <noempty>N</noempty>
+    <include>N</include>
+    <include_field/>
+    <rownum>N</rownum>
+    <rownumByFile>N</rownumByFile>
+    <rownum_field/>
+    <format>DOS</format>
+    <encoding>UTF-8</encoding>
+    <length>Characters</length>
+    <add_to_result_filenames>Y</add_to_result_filenames>
+    <file>
+      <name>/home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/POLIZAS_DE_SEGUROS.csv</name>
+      <filemask/>
+      <exclude_filemask/>
+      <file_required>N</file_required>
+      <include_subfolders>N</include_subfolders>
+      <type>CSV</type>
+      <compression>None</compression>
+    </file>
+    <filters>
+    </filters>
+    <fields>
+      <field>
+        <name>cedula_paciente</name>
+        <type>String</type>
+        <format>#</format>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>15</length>
+        <precision>0</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>empresa</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>12</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>titular</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>2</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>tipo_poliza</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>10</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>hospitalizacion</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>3</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>cirugia</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>2</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>maternidad</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>2</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>radiografias</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>3</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>examenes</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>2</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>ambulancia</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>2</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>cobertura</name>
+        <type>String</type>
+        <format>#.#</format>
+        <currency>€</currency>
+        <decimal>.</decimal>
+        <group>,</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>15</length>
+        <precision>0</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+      <field>
+        <name>aprobada</name>
+        <type>String</type>
+        <format/>
+        <currency>€</currency>
+        <decimal>,</decimal>
+        <group>.</group>
+        <nullif>-</nullif>
+        <ifnull/>
+        <position>-1</position>
+        <length>2</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+        <repeat>N</repeat>
+      </field>
+    </fields>
+    <limit>0</limit>
+    <error_ignored>N</error_ignored>
+    <skip_bad_files>N</skip_bad_files>
+    <file_error_field/>
+    <file_error_message_field/>
+    <error_line_skipped>N</error_line_skipped>
+    <error_count_field/>
+    <error_fields_field/>
+    <error_text_field/>
+    <bad_line_files_destination_directory/>
+    <bad_line_files_extension>warning</bad_line_files_extension>
+    <error_line_files_destination_directory/>
+    <error_line_files_extension>error</error_line_files_extension>
+    <line_number_files_destination_directory/>
+    <line_number_files_extension>line</line_number_files_extension>
+    <date_format_lenient>Y</date_format_lenient>
+    <date_format_locale>es_ES</date_format_locale>
+    <shortFileFieldName/>
+    <pathFieldName/>
+    <hiddenFieldName/>
+    <lastModificationTimeFieldName/>
+    <uriNameFieldName/>
+    <rootUriNameFieldName/>
+    <extensionFieldName/>
+    <sizeFieldName/>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>80</xloc>
+      <yloc>300</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Normalizar staging</name>
+    <type>ExecSQL</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <connection>supabase_SWH</connection>
+    <execute_each_row>N</execute_each_row>
+    <single_statement>N</single_statement>
+    <replace_variables>N</replace_variables>
+    <quoteString>N</quoteString>
+    <sql>UPDATE staging.stg_paciente SET
+  cedula = NULLIF(regexp_replace(btrim(cedula), '[[:space:]]+', ' ', 'g'), ''),
+  nombre = NULLIF(regexp_replace(btrim(nombre), '[[:space:]]+', ' ', 'g'), ''),
+  apellido = NULLIF(regexp_replace(btrim(apellido), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_nacimiento = NULLIF(regexp_replace(btrim(fecha_nacimiento), '[[:space:]]+', ' ', 'g'), ''),
+  tipo_sangre = NULLIF(regexp_replace(btrim(tipo_sangre), '[[:space:]]+', ' ', 'g'), ''),
+  sexo_id = NULLIF(regexp_replace(btrim(sexo_id), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion_sexo = NULLIF(regexp_replace(btrim(descripcion_sexo), '[[:space:]]+', ' ', 'g'), ''),
+  edo_civil_id = NULLIF(regexp_replace(btrim(edo_civil_id), '[[:space:]]+', ' ', 'g'), ''),
+  descrip_edo_civil = NULLIF(regexp_replace(btrim(descrip_edo_civil), '[[:space:]]+', ' ', 'g'), ''),
+  nacionalidad = NULLIF(regexp_replace(btrim(nacionalidad), '[[:space:]]+', ' ', 'g'), ''),
+  hipertenso = NULLIF(regexp_replace(btrim(hipertenso), '[[:space:]]+', ' ', 'g'), ''),
+  artritis = NULLIF(regexp_replace(btrim(artritis), '[[:space:]]+', ' ', 'g'), ''),
+  osteoporosis = NULLIF(regexp_replace(btrim(osteoporosis), '[[:space:]]+', ' ', 'g'), ''),
+  diabetes = NULLIF(regexp_replace(btrim(diabetes), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_medico SET
+  cedula = NULLIF(regexp_replace(btrim(cedula), '[[:space:]]+', ' ', 'g'), ''),
+  cod_colegio_medicos = NULLIF(regexp_replace(btrim(cod_colegio_medicos), '[[:space:]]+', ' ', 'g'), ''),
+  nombre = NULLIF(regexp_replace(btrim(nombre), '[[:space:]]+', ' ', 'g'), ''),
+  apellido = NULLIF(regexp_replace(btrim(apellido), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_nacimiento = NULLIF(regexp_replace(btrim(fecha_nacimiento), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_contratacion = NULLIF(regexp_replace(btrim(fecha_contratacion), '[[:space:]]+', ' ', 'g'), ''),
+  sexo_id = NULLIF(regexp_replace(btrim(sexo_id), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion_sexo = NULLIF(regexp_replace(btrim(descripcion_sexo), '[[:space:]]+', ' ', 'g'), ''),
+  edo_civil_id = NULLIF(regexp_replace(btrim(edo_civil_id), '[[:space:]]+', ' ', 'g'), ''),
+  descrip_edo_civil = NULLIF(regexp_replace(btrim(descrip_edo_civil), '[[:space:]]+', ' ', 'g'), ''),
+  anos_exper = NULLIF(regexp_replace(btrim(anos_exper), '[[:space:]]+', ' ', 'g'), ''),
+  id_area = NULLIF(regexp_replace(btrim(id_area), '[[:space:]]+', ' ', 'g'), ''),
+  piso = NULLIF(regexp_replace(btrim(piso), '[[:space:]]+', ' ', 'g'), ''),
+  pasillo = NULLIF(regexp_replace(btrim(pasillo), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_personal_sanit SET
+  ci_personal = NULLIF(regexp_replace(btrim(ci_personal), '[[:space:]]+', ' ', 'g'), ''),
+  nombre = NULLIF(regexp_replace(btrim(nombre), '[[:space:]]+', ' ', 'g'), ''),
+  apellido = NULLIF(regexp_replace(btrim(apellido), '[[:space:]]+', ' ', 'g'), ''),
+  funcion = NULLIF(regexp_replace(btrim(funcion), '[[:space:]]+', ' ', 'g'), ''),
+  area_id = NULLIF(regexp_replace(btrim(area_id), '[[:space:]]+', ' ', 'g'), ''),
+  sexo_id = NULLIF(regexp_replace(btrim(sexo_id), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion_sexo = NULLIF(regexp_replace(btrim(descripcion_sexo), '[[:space:]]+', ' ', 'g'), ''),
+  edo_civil_id = NULLIF(regexp_replace(btrim(edo_civil_id), '[[:space:]]+', ' ', 'g'), ''),
+  descrip_edo_civil = NULLIF(regexp_replace(btrim(descrip_edo_civil), '[[:space:]]+', ' ', 'g'), ''),
+  nacionalidad = NULLIF(regexp_replace(btrim(nacionalidad), '[[:space:]]+', ' ', 'g'), ''),
+  piso = NULLIF(regexp_replace(btrim(piso), '[[:space:]]+', ' ', 'g'), ''),
+  pasillo = NULLIF(regexp_replace(btrim(pasillo), '[[:space:]]+', ' ', 'g'), ''),
+  id_especialidad = NULLIF(regexp_replace(btrim(id_especialidad), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion_especialidad = NULLIF(regexp_replace(btrim(descripcion_especialidad), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_area SET
+  id_area = NULLIF(regexp_replace(btrim(id_area), '[[:space:]]+', ' ', 'g'), ''),
+  piso = NULLIF(regexp_replace(btrim(piso), '[[:space:]]+', ' ', 'g'), ''),
+  pasillo = NULLIF(regexp_replace(btrim(pasillo), '[[:space:]]+', ' ', 'g'), ''),
+  id_especialidad = NULLIF(regexp_replace(btrim(id_especialidad), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion_especialidad = NULLIF(regexp_replace(btrim(descripcion_especialidad), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_catalogo_clinico SET
+  origen = NULLIF(regexp_replace(btrim(origen), '[[:space:]]+', ' ', 'g'), ''),
+  codigo = NULLIF(regexp_replace(btrim(codigo), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion = NULLIF(regexp_replace(btrim(descripcion), '[[:space:]]+', ' ', 'g'), ''),
+  tipo = NULLIF(regexp_replace(btrim(tipo), '[[:space:]]+', ' ', 'g'), ''),
+  costo = NULLIF(regexp_replace(btrim(costo), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_medicamento_proveedor SET
+  id_medicina = NULLIF(regexp_replace(btrim(id_medicina), '[[:space:]]+', ' ', 'g'), ''),
+  nombre_medicina = NULLIF(regexp_replace(btrim(nombre_medicina), '[[:space:]]+', ' ', 'g'), ''),
+  presentacion = NULLIF(regexp_replace(btrim(presentacion), '[[:space:]]+', ' ', 'g'), ''),
+  posologia = NULLIF(regexp_replace(btrim(posologia), '[[:space:]]+', ' ', 'g'), ''),
+  efectos_secundarios = NULLIF(regexp_replace(btrim(efectos_secundarios), '[[:space:]]+', ' ', 'g'), ''),
+  id_proveedor = NULLIF(regexp_replace(btrim(id_proveedor), '[[:space:]]+', ' ', 'g'), ''),
+  nombre_proveedor = NULLIF(regexp_replace(btrim(nombre_proveedor), '[[:space:]]+', ' ', 'g'), ''),
+  rif = NULLIF(regexp_replace(btrim(rif), '[[:space:]]+', ' ', 'g'), ''),
+  telefono = NULLIF(regexp_replace(btrim(telefono), '[[:space:]]+', ' ', 'g'), ''),
+  tipo_proveedor_id = NULLIF(regexp_replace(btrim(tipo_proveedor_id), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion_tipo_provee = NULLIF(regexp_replace(btrim(descripcion_tipo_provee), '[[:space:]]+', ' ', 'g'), ''),
+  edo_civil_id = NULLIF(regexp_replace(btrim(edo_civil_id), '[[:space:]]+', ' ', 'g'), ''),
+  descrip_edo_civil = NULLIF(regexp_replace(btrim(descrip_edo_civil), '[[:space:]]+', ' ', 'g'), ''),
+  ciudad_id = NULLIF(regexp_replace(btrim(ciudad_id), '[[:space:]]+', ' ', 'g'), ''),
+  nombre_ciudad = NULLIF(regexp_replace(btrim(nombre_ciudad), '[[:space:]]+', ' ', 'g'), ''),
+  direccion = NULLIF(regexp_replace(btrim(direccion), '[[:space:]]+', ' ', 'g'), ''),
+  id_estado = NULLIF(regexp_replace(btrim(id_estado), '[[:space:]]+', ' ', 'g'), ''),
+  descrip_estado = NULLIF(regexp_replace(btrim(descrip_estado), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_facturacion SET
+  id_factura = NULLIF(regexp_replace(btrim(id_factura), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_paciente = NULLIF(regexp_replace(btrim(cedula_paciente), '[[:space:]]+', ' ', 'g'), ''),
+  cod_tipo_servicio = NULLIF(regexp_replace(btrim(cod_tipo_servicio), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_facturacion = NULLIF(regexp_replace(btrim(fecha_facturacion), '[[:space:]]+', ' ', 'g'), ''),
+  nro_poliza = NULLIF(regexp_replace(btrim(nro_poliza), '[[:space:]]+', ' ', 'g'), ''),
+  cod_estado_factura = NULLIF(regexp_replace(btrim(cod_estado_factura), '[[:space:]]+', ' ', 'g'), ''),
+  nro_historia = NULLIF(regexp_replace(btrim(nro_historia), '[[:space:]]+', ' ', 'g'), ''),
+  id_area = NULLIF(regexp_replace(btrim(id_area), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_inicio = NULLIF(regexp_replace(btrim(fecha_inicio), '[[:space:]]+', ' ', 'g'), ''),
+  costo_bolivares = NULLIF(regexp_replace(btrim(costo_bolivares), '[[:space:]]+', ' ', 'g'), ''),
+  dias_cubiertos_seguro = NULLIF(regexp_replace(btrim(dias_cubiertos_seguro), '[[:space:]]+', ' ', 'g'), ''),
+  cant_dias = NULLIF(regexp_replace(btrim(cant_dias), '[[:space:]]+', ' ', 'g'), ''),
+  numero_cama = NULLIF(regexp_replace(btrim(numero_cama), '[[:space:]]+', ' ', 'g'), ''),
+  numero_factura = NULLIF(regexp_replace(btrim(numero_factura), '[[:space:]]+', ' ', 'g'), ''),
+  tipo_pagador = NULLIF(regexp_replace(btrim(tipo_pagador), '[[:space:]]+', ' ', 'g'), ''),
+  monto_egreso = NULLIF(regexp_replace(btrim(monto_egreso), '[[:space:]]+', ' ', 'g'), ''),
+  monto_cobrado = NULLIF(regexp_replace(btrim(monto_cobrado), '[[:space:]]+', ' ', 'g'), ''),
+  monto_pendiente = NULLIF(regexp_replace(btrim(monto_pendiente), '[[:space:]]+', ' ', 'g'), ''),
+  monto_cubierto_seguro = NULLIF(regexp_replace(btrim(monto_cubierto_seguro), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_pago = NULLIF(regexp_replace(btrim(fecha_pago), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_vencimiento = NULLIF(regexp_replace(btrim(fecha_vencimiento), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_intervencion SET
+  id_registro = NULLIF(regexp_replace(btrim(id_registro), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_medico = NULLIF(regexp_replace(btrim(cedula_medico), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_paciente = NULLIF(regexp_replace(btrim(cedula_paciente), '[[:space:]]+', ' ', 'g'), ''),
+  id_intervencion = NULLIF(regexp_replace(btrim(id_intervencion), '[[:space:]]+', ' ', 'g'), ''),
+  ci_personal_prim = NULLIF(regexp_replace(btrim(ci_personal_prim), '[[:space:]]+', ' ', 'g'), ''),
+  ci_personal_secun = NULLIF(regexp_replace(btrim(ci_personal_secun), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_practica = NULLIF(regexp_replace(btrim(fecha_practica), '[[:space:]]+', ' ', 'g'), ''),
+  cod_riesgo = NULLIF(regexp_replace(btrim(cod_riesgo), '[[:space:]]+', ' ', 'g'), ''),
+  gastos_equipos = NULLIF(regexp_replace(btrim(gastos_equipos), '[[:space:]]+', ' ', 'g'), ''),
+  costo = NULLIF(regexp_replace(btrim(costo), '[[:space:]]+', ' ', 'g'), ''),
+  honorario_equipo = NULLIF(regexp_replace(btrim(honorario_equipo), '[[:space:]]+', ' ', 'g'), ''),
+  duracion = NULLIF(regexp_replace(btrim(duracion), '[[:space:]]+', ' ', 'g'), ''),
+  id_interv_realizada = NULLIF(regexp_replace(btrim(id_interv_realizada), '[[:space:]]+', ' ', 'g'), ''),
+  nro_poliza = NULLIF(regexp_replace(btrim(nro_poliza), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_diagnostico SET
+  id_registro = NULLIF(regexp_replace(btrim(id_registro), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_medico = NULLIF(regexp_replace(btrim(cedula_medico), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_paciente = NULLIF(regexp_replace(btrim(cedula_paciente), '[[:space:]]+', ' ', 'g'), ''),
+  id_diagnostico = NULLIF(regexp_replace(btrim(id_diagnostico), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_elaboracion = NULLIF(regexp_replace(btrim(fecha_elaboracion), '[[:space:]]+', ' ', 'g'), ''),
+  num_ingreso = NULLIF(regexp_replace(btrim(num_ingreso), '[[:space:]]+', ' ', 'g'), ''),
+  id_diag_realizado = NULLIF(regexp_replace(btrim(id_diag_realizado), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_tratamiento SET
+  id_registro = NULLIF(regexp_replace(btrim(id_registro), '[[:space:]]+', ' ', 'g'), ''),
+  id_medicina = NULLIF(regexp_replace(btrim(id_medicina), '[[:space:]]+', ' ', 'g'), ''),
+  id_tratamiento = NULLIF(regexp_replace(btrim(id_tratamiento), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_inicio = NULLIF(regexp_replace(btrim(fecha_inicio), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_fin = NULLIF(regexp_replace(btrim(fecha_fin), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_medico = NULLIF(regexp_replace(btrim(cedula_medico), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_paciente = NULLIF(regexp_replace(btrim(cedula_paciente), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_elaboracion_pres = NULLIF(regexp_replace(btrim(fecha_elaboracion_pres), '[[:space:]]+', ' ', 'g'), ''),
+  cant_dias = NULLIF(regexp_replace(btrim(cant_dias), '[[:space:]]+', ' ', 'g'), ''),
+  numero_ingreso = NULLIF(regexp_replace(btrim(numero_ingreso), '[[:space:]]+', ' ', 'g'), ''),
+  id_prescripcion = NULLIF(regexp_replace(btrim(id_prescripcion), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_ext_polizas SET
+  nro_poliza = NULLIF(regexp_replace(btrim(nro_poliza), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_paciente = NULLIF(regexp_replace(btrim(cedula_paciente), '[[:space:]]+', ' ', 'g'), ''),
+  empresa = NULLIF(regexp_replace(btrim(empresa), '[[:space:]]+', ' ', 'g'), ''),
+  tipo_poliza = NULLIF(regexp_replace(btrim(tipo_poliza), '[[:space:]]+', ' ', 'g'), ''),
+  hospitalizacion = NULLIF(regexp_replace(btrim(hospitalizacion), '[[:space:]]+', ' ', 'g'), ''),
+  cirugia = NULLIF(regexp_replace(btrim(cirugia), '[[:space:]]+', ' ', 'g'), ''),
+  maternidad = NULLIF(regexp_replace(btrim(maternidad), '[[:space:]]+', ' ', 'g'), ''),
+  radiografias = NULLIF(regexp_replace(btrim(radiografias), '[[:space:]]+', ' ', 'g'), ''),
+  examenes = NULLIF(regexp_replace(btrim(examenes), '[[:space:]]+', ' ', 'g'), ''),
+  ambulancia = NULLIF(regexp_replace(btrim(ambulancia), '[[:space:]]+', ' ', 'g'), ''),
+  cobertura = NULLIF(regexp_replace(btrim(cobertura), '[[:space:]]+', ' ', 'g'), ''),
+  aprobada = NULLIF(regexp_replace(btrim(aprobada), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_ext_historias_medicas SET
+  nro_historia = NULLIF(regexp_replace(btrim(nro_historia), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_paciente = NULLIF(regexp_replace(btrim(cedula_paciente), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_historia = NULLIF(regexp_replace(btrim(fecha_historia), '[[:space:]]+', ' ', 'g'), ''),
+  peso_actual = NULLIF(regexp_replace(btrim(peso_actual), '[[:space:]]+', ' ', 'g'), ''),
+  peso_ideal = NULLIF(regexp_replace(btrim(peso_ideal), '[[:space:]]+', ' ', 'g'), ''),
+  tension = NULLIF(regexp_replace(btrim(tension), '[[:space:]]+', ' ', 'g'), ''),
+  fumador = NULLIF(regexp_replace(btrim(fumador), '[[:space:]]+', ' ', 'g'), ''),
+  prob_respiratorio = NULLIF(regexp_replace(btrim(prob_respiratorio), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_ext_registro_epidemiologico SET
+  num_registroe = NULLIF(regexp_replace(btrim(num_registroe), '[[:space:]]+', ' ', 'g'), ''),
+  cantidad_habi = NULLIF(regexp_replace(btrim(cantidad_habi), '[[:space:]]+', ' ', 'g'), ''),
+  enfermedad = NULLIF(regexp_replace(btrim(enfermedad), '[[:space:]]+', ' ', 'g'), ''),
+  cant_casos = NULLIF(regexp_replace(btrim(cant_casos), '[[:space:]]+', ' ', 'g'), ''),
+  situacion_actual = NULLIF(regexp_replace(btrim(situacion_actual), '[[:space:]]+', ' ', 'g'), ''),
+  estado = NULLIF(regexp_replace(btrim(estado), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_registro = NULLIF(regexp_replace(btrim(fecha_registro), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_intervencion_medico SET
+  id_interv_realizada = NULLIF(regexp_replace(btrim(id_interv_realizada), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_medico = NULLIF(regexp_replace(btrim(cedula_medico), '[[:space:]]+', ' ', 'g'), ''),
+  rol = NULLIF(regexp_replace(btrim(rol), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_intervencion_personal SET
+  id_interv_realizada = NULLIF(regexp_replace(btrim(id_interv_realizada), '[[:space:]]+', ' ', 'g'), ''),
+  ci_personal = NULLIF(regexp_replace(btrim(ci_personal), '[[:space:]]+', ' ', 'g'), ''),
+  orden = NULLIF(regexp_replace(btrim(orden), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_tratamiento_medicamento SET
+  id_prescripcion = NULLIF(regexp_replace(btrim(id_prescripcion), '[[:space:]]+', ' ', 'g'), ''),
+  id_tratamiento = NULLIF(regexp_replace(btrim(id_tratamiento), '[[:space:]]+', ' ', 'g'), ''),
+  id_medicina = NULLIF(regexp_replace(btrim(id_medicina), '[[:space:]]+', ' ', 'g'), ''),
+  dosis = NULLIF(regexp_replace(btrim(dosis), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_efecto_secundario SET
+  id_registro_efecto = NULLIF(regexp_replace(btrim(id_registro_efecto), '[[:space:]]+', ' ', 'g'), ''),
+  id_medicina = NULLIF(regexp_replace(btrim(id_medicina), '[[:space:]]+', ' ', 'g'), ''),
+  cedula_paciente = NULLIF(regexp_replace(btrim(cedula_paciente), '[[:space:]]+', ' ', 'g'), ''),
+  fecha_reporte = NULLIF(regexp_replace(btrim(fecha_reporte), '[[:space:]]+', ' ', 'g'), ''),
+  severidad = NULLIF(regexp_replace(btrim(severidad), '[[:space:]]+', ' ', 'g'), ''),
+  descripcion_efecto = NULLIF(regexp_replace(btrim(descripcion_efecto), '[[:space:]]+', ' ', 'g'), '');
+
+UPDATE staging.stg_paciente SET
+  hipertenso = CASE WHEN upper(hipertenso) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(hipertenso) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(hipertenso) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE hipertenso END,
+  artritis = CASE WHEN upper(artritis) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(artritis) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(artritis) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE artritis END,
+  osteoporosis = CASE WHEN upper(osteoporosis) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(osteoporosis) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(osteoporosis) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE osteoporosis END,
+  diabetes = CASE WHEN upper(diabetes) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(diabetes) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(diabetes) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE diabetes END;
+
+UPDATE staging.stg_ext_polizas SET
+  hospitalizacion = CASE WHEN upper(hospitalizacion) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(hospitalizacion) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(hospitalizacion) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE hospitalizacion END,
+  cirugia = CASE WHEN upper(cirugia) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(cirugia) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(cirugia) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE cirugia END,
+  maternidad = CASE WHEN upper(maternidad) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(maternidad) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(maternidad) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE maternidad END,
+  radiografias = CASE WHEN upper(radiografias) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(radiografias) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(radiografias) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE radiografias END,
+  examenes = CASE WHEN upper(examenes) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(examenes) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(examenes) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE examenes END,
+  ambulancia = CASE WHEN upper(ambulancia) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(ambulancia) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(ambulancia) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE ambulancia END,
+  aprobada = CASE WHEN upper(aprobada) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(aprobada) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(aprobada) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE aprobada END;
+
+UPDATE staging.stg_ext_historias_medicas SET
+  fumador = CASE WHEN upper(fumador) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(fumador) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(fumador) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE fumador END,
+  prob_respiratorio = CASE WHEN upper(prob_respiratorio) IN ('SI','SÍ','S','TRUE','1','Y','YES') THEN 'SI' WHEN upper(prob_respiratorio) IN ('NO','N','FALSE','0') THEN 'NO' WHEN upper(prob_respiratorio) IN ('NI','N/I','N/A','ND','N/D','NO ESPECIFICADO') THEN 'NO ESPECIFICADO' ELSE prob_respiratorio END;
+
+UPDATE staging.stg_ext_polizas SET
+  cobertura = CASE WHEN cobertura ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(cobertura,'.','') WHEN cobertura ~ '^[0-9]+,[0-9]+$' THEN replace(cobertura,',','.') ELSE cobertura END;
+
+UPDATE staging.stg_ext_registro_epidemiologico SET
+  cantidad_habi = CASE WHEN cantidad_habi ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(cantidad_habi,'.','') WHEN cantidad_habi ~ '^[0-9]+,[0-9]+$' THEN replace(cantidad_habi,',','.') ELSE cantidad_habi END,
+  cant_casos = CASE WHEN cant_casos ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(cant_casos,'.','') WHEN cant_casos ~ '^[0-9]+,[0-9]+$' THEN replace(cant_casos,',','.') ELSE cant_casos END;
+
+UPDATE staging.stg_ext_historias_medicas SET
+  peso_actual = CASE WHEN peso_actual ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(peso_actual,'.','') WHEN peso_actual ~ '^[0-9]+,[0-9]+$' THEN replace(peso_actual,',','.') ELSE peso_actual END,
+  peso_ideal = CASE WHEN peso_ideal ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(peso_ideal,'.','') WHEN peso_ideal ~ '^[0-9]+,[0-9]+$' THEN replace(peso_ideal,',','.') ELSE peso_ideal END;
+
+UPDATE staging.stg_facturacion SET
+  costo_bolivares = CASE WHEN costo_bolivares ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(costo_bolivares,'.','') WHEN costo_bolivares ~ '^[0-9]+,[0-9]+$' THEN replace(costo_bolivares,',','.') ELSE costo_bolivares END,
+  monto_egreso = CASE WHEN monto_egreso ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(monto_egreso,'.','') WHEN monto_egreso ~ '^[0-9]+,[0-9]+$' THEN replace(monto_egreso,',','.') ELSE monto_egreso END,
+  monto_cobrado = CASE WHEN monto_cobrado ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(monto_cobrado,'.','') WHEN monto_cobrado ~ '^[0-9]+,[0-9]+$' THEN replace(monto_cobrado,',','.') ELSE monto_cobrado END,
+  monto_pendiente = CASE WHEN monto_pendiente ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(monto_pendiente,'.','') WHEN monto_pendiente ~ '^[0-9]+,[0-9]+$' THEN replace(monto_pendiente,',','.') ELSE monto_pendiente END,
+  monto_cubierto_seguro = CASE WHEN monto_cubierto_seguro ~ '^[0-9]{1,3}(\.[0-9]{3})+$' THEN replace(monto_cubierto_seguro,'.','') WHEN monto_cubierto_seguro ~ '^[0-9]+,[0-9]+$' THEN replace(monto_cubierto_seguro,',','.') ELSE monto_cubierto_seguro END;
+
+UPDATE staging.stg_ext_historias_medicas SET
+  fecha_historia = CASE WHEN fecha_historia ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_historia,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_historia END;
+
+UPDATE staging.stg_ext_registro_epidemiologico SET
+  fecha_registro = CASE WHEN fecha_registro ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_registro,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_registro END;
+
+UPDATE staging.stg_facturacion SET
+  fecha_facturacion = CASE WHEN fecha_facturacion ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_facturacion,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_facturacion END,
+  fecha_inicio = CASE WHEN fecha_inicio ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_inicio,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_inicio END,
+  fecha_pago = CASE WHEN fecha_pago ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_pago,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_pago END,
+  fecha_vencimiento = CASE WHEN fecha_vencimiento ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_vencimiento,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_vencimiento END;
+
+UPDATE staging.stg_intervencion SET
+  fecha_practica = CASE WHEN fecha_practica ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_practica,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_practica END;
+
+UPDATE staging.stg_diagnostico SET
+  fecha_elaboracion = CASE WHEN fecha_elaboracion ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_elaboracion,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_elaboracion END;
+
+UPDATE staging.stg_tratamiento SET
+  fecha_inicio = CASE WHEN fecha_inicio ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_inicio,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_inicio END,
+  fecha_fin = CASE WHEN fecha_fin ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_fin,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_fin END,
+  fecha_elaboracion_pres = CASE WHEN fecha_elaboracion_pres ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_elaboracion_pres,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_elaboracion_pres END;
+
+UPDATE staging.stg_efecto_secundario SET
+  fecha_reporte = CASE WHEN fecha_reporte ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_reporte,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_reporte END;
+
+UPDATE staging.stg_paciente SET
+  fecha_nacimiento = CASE WHEN fecha_nacimiento ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_nacimiento,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_nacimiento END;
+
+UPDATE staging.stg_medico SET
+  fecha_nacimiento = CASE WHEN fecha_nacimiento ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_nacimiento,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_nacimiento END,
+  fecha_contratacion = CASE WHEN fecha_contratacion ~ '^[0-9]{2}/[0-9]{2}/[0-9]{4}$' THEN to_char(to_date(fecha_contratacion,'DD/MM/YYYY'),'YYYY-MM-DD') ELSE fecha_contratacion END;
+
+UPDATE staging.stg_ext_registro_epidemiologico SET enfermedad = CASE WHEN enfermedad IN ('CHINGUNKUNYA','CHIKUNGUNYA') THEN 'CHIKUNGUNYA' WHEN enfermedad = 'FIEMBRE_AMARILLA' THEN 'FIEBRE AMARILLA' ELSE enfermedad END;
+
+UPDATE staging.stg_ext_historias_medicas SET tension = replace(tension, ' ', '');
+
+ALTER TABLE staging.stg_ext_historias_medicas ADD COLUMN IF NOT EXISTS presion_sistolica INTEGER;
+
+ALTER TABLE staging.stg_ext_historias_medicas ADD COLUMN IF NOT EXISTS presion_diastolica INTEGER;
+
+UPDATE staging.stg_ext_historias_medicas SET presion_sistolica = CASE WHEN tension ~ '^[0-9]{2,3}/[0-9]{2,3}$' THEN split_part(tension,'/',1)::integer ELSE NULL END, presion_diastolica = CASE WHEN tension ~ '^[0-9]{2,3}/[0-9]{2,3}$' THEN split_part(tension,'/',2)::integer ELSE NULL END;</sql>
+    <set_params>N</set_params>
+    <insert_field/>
+    <update_field/>
+    <delete_field/>
+    <read_field/>
+    <arguments>
+    </arguments>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>128</xloc>
+      <yloc>176</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step>
+    <name>Registrar linea vacia</name>
+    <type>Constant</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name/>
+    </partitioning>
+    <fields>
+      <field>
+        <name>sql_rechazo</name>
+        <type>String</type>
+        <format/>
+        <currency/>
+        <decimal/>
+        <group/>
+        <nullif>INSERT INTO etl.rechazos (id_ejecucion, proceso, tabla_origen, clave, motivo, dato_crudo) VALUES ((SELECT max(id) FROM etl.control_ejecucion WHERE estado='EN_PROCESO'), 'POLIZAS', 'POLIZAS_DE_SEGUROS.csv', NULL, 'CEDULA_VACIA', ';;;;;;;;;;;')</nullif>
+        <length>-1</length>
+        <precision>-1</precision>
+        <set_empty_string>N</set_empty_string>
+      </field>
+    </fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps>
+      <input>
+      </input>
+      <output>
+      </output>
+    </remotesteps>
+    <GUI>
+      <xloc>384</xloc>
+      <yloc>304</yloc>
+      <draw>Y</draw>
+    </GUI>
+  </step>
+  <step_error_handling>
+  </step_error_handling>
+  <slave-step-copy-partition-distribution>
+  </slave-step-copy-partition-distribution>
+  <slave_transformation>N</slave_transformation>
+  <attributes/>
+</transformation>

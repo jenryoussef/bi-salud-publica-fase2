@@ -1,0 +1,15 @@
+2026/12/04 23:39:53 - Pan - Logging is at level : Basic
+2026/12/04 23:39:53 - Pan - Start of run.
+2026/12/04 23:39:54 - trans_07_reporte_calidad - Dispatching started for transformation [trans_07_reporte_calidad]
+2026/12/04 23:39:57 - Registrar calidad y cerrar ejecucion.0 - Finished reading query, closing connection.
+2026/12/04 23:39:57 - Registrar calidad y cerrar ejecucion.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/04 23:39:57 - Consultar metricas de calidad.0 - Finished reading query, closing connection
+2026/12/04 23:39:57 - Escribir reporte CSV.0 - Finished processing (I=0, O=42, R=41, W=41, U=0, E=0)
+2026/12/04 23:39:58 - Consultar metricas de calidad.0 - Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2026/12/04 23:39:58 - Pan - Finished!
+2026/12/04 23:39:58 - Pan - Start=2026/12/04 23:39:54.159, Stop=2026/12/04 23:39:58.089
+2026/12/04 23:39:58 - Pan - Processing ended after 3 seconds.
+2026/12/04 23:39:58 - trans_07_reporte_calidad -  
+2026/12/04 23:39:58 - trans_07_reporte_calidad - Step Consultar metricas de calidad.0 ended successfully, processed 41 lines. ( 13 lines/s)
+2026/12/04 23:39:58 - trans_07_reporte_calidad - Step Escribir reporte CSV.0 ended successfully, processed 41 lines. ( 13 lines/s)
+2026/12/04 23:39:58 - trans_07_reporte_calidad - Step Registrar calidad y cerrar ejecucion.0 ended successfully, processed 1 lines. ( 0 lines/s)

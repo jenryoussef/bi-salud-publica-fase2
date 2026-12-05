@@ -3,6 +3,9 @@
 -- aqui esta el odelo imensional (Dimensiones y 4 tablas de hechos)
 -- ============================================================================
 
+-- Crea el esquema si no existe: permite ejecutar el script en una base limpia.
+CREATE SCHEMA IF NOT EXISTS dwh;
+
 -- -------------------------
 -- 1. TABLAS DE DIMENSIONES
 -- -------------------------

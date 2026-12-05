@@ -1,0 +1,45 @@
+2026/12/04 23:31:31 - Pan - Logging is at level : Basic
+2026/12/04 23:31:31 - Pan - Start of run.
+2026/12/04 23:31:32 - trans_02_extraer_archivos - Dispatching started for transformation [trans_02_extraer_archivos]
+2026/12/04 23:31:34 - OUT_Epidemiologia.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:34 - OUT_Polizas.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:34 - OUT_ historias.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/04 23:31:34 - IN_Epidemiologia.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/EPIDEMIOLOGIA.txt
+2026/12/04 23:31:34 - IN_historias.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/HISTORIAS_MEDICAS.csv
+2026/12/04 23:31:34 - IN_Polizas.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/POLIZAS_DE_SEGUROS.csv
+2026/12/04 23:31:34 - IN_Epidemiologia.0 - Finished processing (I=8, O=0, R=0, W=7, U=1, E=0)
+2026/12/04 23:31:34 - Normalizar_Epidemiologia.0 - Finished processing (I=0, O=0, R=7, W=7, U=0, E=0)
+2026/12/04 23:31:34 - IN_Polizas.0 - Finished processing (I=31, O=0, R=0, W=30, U=1, E=0)
+2026/12/04 23:31:34 - Secuencia_Epidemiologia.0 - Finished processing (I=0, O=0, R=7, W=7, U=0, E=0)
+2026/12/04 23:31:34 - IN_historias.0 - Finished processing (I=27, O=0, R=0, W=26, U=1, E=0)
+2026/12/04 23:31:34 - Filtrar filas.0 - Finished processing (I=0, O=0, R=30, W=26, U=0, E=0)
+2026/12/04 23:31:34 - Campos_Epidemiologia.0 - Finished processing (I=0, O=0, R=7, W=7, U=0, E=0)
+2026/12/04 23:31:34 - Añadir secuencia .0 - Finished processing (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:34 - Replace in string.0 - Finished processing (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:34 - quitar Campos.0 - Finished processing (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:34 - Añadir secuencia.0 - Finished processing (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:34 - formatear fecha .0 - Finished processing (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:34 - Selecciona/Renombra valores.0 - Finished processing (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:34 - OUT_Polizas.0 - Finished processing (I=0, O=26, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:35 - OUT_Epidemiologia.0 - Finished processing (I=0, O=7, R=7, W=7, U=0, E=0)
+2026/12/04 23:31:35 - OUT_ historias.0 - Finished processing (I=0, O=26, R=26, W=26, U=0, E=0)
+2026/12/04 23:31:35 - Pan - Finished!
+2026/12/04 23:31:35 - Pan - Start=2026/12/04 23:31:32.022, Stop=2026/12/04 23:31:35.120
+2026/12/04 23:31:35 - Pan - Processing ended after 3 seconds.
+2026/12/04 23:31:35 - trans_02_extraer_archivos -  
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step IN_Polizas.0 ended successfully, processed 30 lines. ( 10 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Filtrar filas.0 ended successfully, processed 30 lines. ( 10 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Replace in string.0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Añadir secuencia.0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Selecciona/Renombra valores.0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step OUT_Polizas.0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step IN_historias.0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Añadir secuencia .0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step quitar Campos.0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step formatear fecha .0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step OUT_ historias.0 ended successfully, processed 26 lines. ( 8 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step IN_Epidemiologia.0 ended successfully, processed 7 lines. ( 2 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Normalizar_Epidemiologia.0 ended successfully, processed 7 lines. ( 2 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Secuencia_Epidemiologia.0 ended successfully, processed 7 lines. ( 2 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step Campos_Epidemiologia.0 ended successfully, processed 7 lines. ( 2 lines/s)
+2026/12/04 23:31:35 - trans_02_extraer_archivos - Step OUT_Epidemiologia.0 ended successfully, processed 7 lines. ( 2 lines/s)

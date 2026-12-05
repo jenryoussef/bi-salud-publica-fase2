@@ -3,6 +3,9 @@
 -- estas son las ablas de aterrizaje (staging) para OLTP y 3 archivos externos
 -- =================================================================================
 
+-- Crea el esquema si no existe: permite ejecutar el script en una base limpia.
+CREATE SCHEMA IF NOT EXISTS staging;
+
 -- 1. Tablas espejo desde OLTP (sin restricciones FK para permitir limpieza en ETL)
 DROP TABLE IF EXISTS staging.stg_paciente CASCADE;
 CREATE TABLE staging.stg_paciente (

@@ -1,0 +1,42 @@
+proceso,tabla_origen,tabla_destino,leidos,cargados,rechazados,advertencias,regla,detalle
+DIMENSION_AREA,staging / dwh,dwh.dim_area,12,12,0,0,CONTEO_Y_FORMATO,Esperado inicial: 12
+DIMENSION_DIAGNOSTICO,staging / dwh,dwh.dim_diagnostico,32,32,0,0,CONTEO_Y_FORMATO,Esperado inicial: 32
+DIMENSION_ESTADO_FACTURA,staging / dwh,dwh.dim_estado_factura,4,4,0,0,CONTEO_Y_FORMATO,Esperado inicial: 4
+DIMENSION_HISTORIA_MEDICA,staging / dwh,dwh.dim_historia_medica,28,28,0,0,CONTEO_Y_FORMATO,Esperado inicial: 28
+DIMENSION_INTERVENCION,staging / dwh,dwh.dim_intervencion,16,16,0,0,CONTEO_Y_FORMATO,Esperado inicial: 16
+DIMENSION_MEDICAMENTO,staging / dwh,dwh.dim_medicamento,22,22,0,0,CONTEO_Y_FORMATO,Esperado inicial: 22
+DIMENSION_MEDICO,staging / dwh,dwh.dim_medico,12,12,0,0,CONTEO_Y_FORMATO,Esperado inicial: 12
+DIMENSION_PACIENTE,staging / dwh,dwh.dim_paciente,32,32,0,0,CONTEO_Y_FORMATO,Esperado inicial: 32
+DIMENSION_PERSONAL_SANIT,staging / dwh,dwh.dim_personal_sanit,12,12,0,0,CONTEO_Y_FORMATO,Esperado inicial: 12
+DIMENSION_POLIZA,staging / dwh,dwh.dim_poliza,28,28,0,0,CONTEO_Y_FORMATO,Esperado inicial: 28
+DIMENSION_PROVEEDOR,staging / dwh,dwh.dim_proveedor,12,12,0,0,CONTEO_Y_FORMATO,Esperado inicial: 12
+DIMENSION_REGISTRO_EPIDEMIOLOGICO,staging / dwh,dwh.dim_registro_epidemiologico,9,9,0,0,CONTEO_Y_FORMATO,Esperado inicial: 9
+DIMENSION_RIESGO,staging / dwh,dwh.dim_riesgo,5,5,0,0,CONTEO_Y_FORMATO,Esperado inicial: 5
+DIMENSION_TIPO_SERVICIO,staging / dwh,dwh.dim_tipo_servicio,5,5,0,0,CONTEO_Y_FORMATO,Esperado inicial: 5
+DIMENSION_TRATAMIENTO,staging / dwh,dwh.dim_tratamiento,14,14,0,0,CONTEO_Y_FORMATO,Esperado inicial: 14
+HECHO_DIAGNOSTICO,staging / dwh,dwh.fact_diagnostico,120,120,0,0,CONTEO_Y_FORMATO,Esperado inicial: 120
+HECHO_EFECTO_SECUNDARIO,staging / dwh,dwh.fact_efecto_secundario,40,40,0,0,CONTEO_Y_FORMATO,Esperado inicial: 40
+HECHO_EPIDEMIOLOGIA,staging / dwh,dwh.fact_epidemiologia,7,7,0,0,CONTEO_Y_FORMATO,Esperado inicial: 7
+HECHO_FACTURACION,staging / dwh,dwh.fact_facturacion,300,300,0,0,CONTEO_Y_FORMATO,Esperado inicial: 300
+HECHO_INTERVENCION,staging / dwh,dwh.fact_intervencion,60,60,0,0,CONTEO_Y_FORMATO,Esperado inicial: 60
+HECHO_TRATAMIENTO,staging / dwh,dwh.fact_tratamiento,120,120,0,0,CONTEO_Y_FORMATO,Esperado inicial: 120
+PUENTE_INTERVENCION_MEDICO,staging / dwh,dwh.bridge_intervencion_medico,82,82,0,0,CONTEO_Y_FORMATO,Esperado inicial: 82
+PUENTE_INTERVENCION_PERSONAL,staging / dwh,dwh.bridge_intervencion_personal,113,113,0,0,CONTEO_Y_FORMATO,Esperado inicial: 113
+PUENTE_TRATAMIENTO_MEDICAMENTO,staging / dwh,dwh.bridge_tratamiento_medicamento,211,211,0,0,CONTEO_Y_FORMATO,Esperado inicial: 211
+STAGING_AREA,OLTP,staging.stg_area,10,10,0,0,CONTEO_Y_FORMATO,Esperado inicial: 10
+STAGING_CATALOGO_CLINICO,OLTP,staging.stg_catalogo_clinico,64,64,0,0,CONTEO_Y_FORMATO,Esperado inicial: 64
+STAGING_DIAGNOSTICO,OLTP,staging.stg_diagnostico,120,120,0,0,CONTEO_Y_FORMATO,Esperado inicial: 120
+STAGING_EFECTO_SECUNDARIO,OLTP,staging.stg_efecto_secundario,40,40,0,0,CONTEO_Y_FORMATO,Esperado inicial: 40
+STAGING_EXT_HISTORIAS_MEDICAS,HISTORIAS_MEDICAS.csv,staging.stg_ext_historias_medicas,26,26,0,12,CONTEO_Y_FORMATO,Esperado inicial: 26
+STAGING_EXT_POLIZAS,POLIZAS_DE_SEGUROS.csv,staging.stg_ext_polizas,30,26,4,3,CONTEO_Y_FORMATO,Esperado inicial: 26
+STAGING_EXT_REGISTRO_EPIDEMIOLOGICO,EPIDEMIOLOGIA.txt,staging.stg_ext_registro_epidemiologico,7,7,0,0,CONTEO_Y_FORMATO,Esperado inicial: 7
+STAGING_FACTURACION,OLTP,staging.stg_facturacion,300,300,0,0,CONTEO_Y_FORMATO,Esperado inicial: 300
+STAGING_INTERVENCION,OLTP,staging.stg_intervencion,60,60,0,0,CONTEO_Y_FORMATO,Esperado inicial: 60
+STAGING_INTERVENCION_MEDICO,OLTP,staging.stg_intervencion_medico,82,82,0,0,CONTEO_Y_FORMATO,Esperado inicial: 82
+STAGING_INTERVENCION_PERSONAL,OLTP,staging.stg_intervencion_personal,113,113,0,0,CONTEO_Y_FORMATO,Esperado inicial: 113
+STAGING_MEDICAMENTO_PROVEEDOR,OLTP,staging.stg_medicamento_proveedor,20,20,0,0,CONTEO_Y_FORMATO,Esperado inicial: 20
+STAGING_MEDICO,OLTP,staging.stg_medico,10,10,0,0,CONTEO_Y_FORMATO,Esperado inicial: 10
+STAGING_PACIENTE,OLTP,staging.stg_paciente,30,30,0,0,CONTEO_Y_FORMATO,Esperado inicial: 30
+STAGING_PERSONAL_SANIT,OLTP,staging.stg_personal_sanit,10,10,0,0,CONTEO_Y_FORMATO,Esperado inicial: 10
+STAGING_TRATAMIENTO,OLTP,staging.stg_tratamiento,120,120,0,0,CONTEO_Y_FORMATO,Esperado inicial: 120
+STAGING_TRATAMIENTO_MEDICAMENTO,OLTP,staging.stg_tratamiento_medicamento,211,211,0,0,CONTEO_Y_FORMATO,Esperado inicial: 211

@@ -1,0 +1,129 @@
+2026/12/05 00:10:53 - Spoon - Iniciando trabajo...
+2026/12/05 00:10:53 - job_01_carga_inicial - Start of job execution
+2026/12/05 00:10:53 - job_01_carga_inicial - Starting entry [Iniciar control inicial]
+2026/12/05 00:10:55 - job_01_carga_inicial - Starting entry [Limpiar datos de negocio DWH]
+2026/12/05 00:11:03 - job_01_carga_inicial - Starting entry [Extraer OLTP]
+2026/12/05 00:11:03 - trans_01_extraer_oltp - Iniciado despacho de la transformaci�n [trans_01_extraer_oltp]
+2026/12/05 00:11:04 - Salida Tabla paciente.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:05 - Salida  facturacion.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:05 - Salida intervencion medico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:05 - Salida  tratamiento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:05 - Salida  efecto secundario.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:07 - Salida Tabla personal.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:07 - Salida  intervencion personal.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:07 - Salida Tabla medico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:07 - Salida diagnostico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:07 - Salida Tabla area.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:08 - Salida Tabla clinico.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:10 - Salida Tabla medicamento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:12 - Salida Tabla intervencion.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:12 - Salida  tratamiento medicamento.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:12 - Entrada  intervencion personal.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada  intervencion medico.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla clinico.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada  tratamiento medicamento.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla area.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla medico.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla personal.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla paciente.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada  efecto secundario.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada  diagnostico.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla medicamento.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla intervencion.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada  tratamiento.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada  intervencion personal.0 - Procesamiento finalizado (I=113, O=0, R=0, W=113, U=0, E=0)
+2026/12/05 00:11:12 - Entrada Tabla clinico.0 - Procesamiento finalizado (I=64, O=0, R=0, W=64, U=0, E=0)
+2026/12/05 00:11:12 - Entrada  tratamiento medicamento.0 - Procesamiento finalizado (I=211, O=0, R=0, W=211, U=0, E=0)
+2026/12/05 00:11:12 - Entrada  intervencion medico.0 - Procesamiento finalizado (I=82, O=0, R=0, W=82, U=0, E=0)
+2026/12/05 00:11:12 - Entrada  facturacion.0 - Finished reading query, closing connection
+2026/12/05 00:11:12 - Entrada Tabla area.0 - Procesamiento finalizado (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/05 00:11:12 - Entrada Tabla medico.0 - Procesamiento finalizado (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/05 00:11:12 - Entrada Tabla personal.0 - Procesamiento finalizado (I=10, O=0, R=0, W=10, U=0, E=0)
+2026/12/05 00:11:12 - Entrada Tabla paciente.0 - Procesamiento finalizado (I=30, O=0, R=0, W=30, U=0, E=0)
+2026/12/05 00:11:12 - Entrada  diagnostico.0 - Procesamiento finalizado (I=121, O=0, R=0, W=121, U=0, E=0)
+2026/12/05 00:11:12 - Entrada Tabla medicamento.0 - Procesamiento finalizado (I=20, O=0, R=0, W=20, U=0, E=0)
+2026/12/05 00:11:12 - Entrada  efecto secundario.0 - Procesamiento finalizado (I=40, O=0, R=0, W=40, U=0, E=0)
+2026/12/05 00:11:12 - Entrada Tabla intervencion.0 - Procesamiento finalizado (I=60, O=0, R=0, W=60, U=0, E=0)
+2026/12/05 00:11:12 - Entrada  tratamiento.0 - Procesamiento finalizado (I=120, O=0, R=0, W=120, U=0, E=0)
+2026/12/05 00:11:12 - Entrada  facturacion.0 - Procesamiento finalizado (I=301, O=0, R=0, W=301, U=0, E=0)
+2026/12/05 00:11:13 - Salida Tabla area.0 - Procesamiento finalizado (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/05 00:11:13 - Salida Tabla clinico.0 - Procesamiento finalizado (I=0, O=64, R=64, W=64, U=0, E=0)
+2026/12/05 00:11:13 - Salida intervencion medico.0 - Procesamiento finalizado (I=0, O=82, R=82, W=82, U=0, E=0)
+2026/12/05 00:11:13 - Salida  intervencion personal.0 - Procesamiento finalizado (I=0, O=113, R=113, W=113, U=0, E=0)
+2026/12/05 00:11:13 - Salida  efecto secundario.0 - Procesamiento finalizado (I=0, O=40, R=40, W=40, U=0, E=0)
+2026/12/05 00:11:13 - Salida Tabla medico.0 - Procesamiento finalizado (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/05 00:11:13 - Salida Tabla personal.0 - Procesamiento finalizado (I=0, O=10, R=10, W=10, U=0, E=0)
+2026/12/05 00:11:13 - Salida Tabla paciente.0 - Procesamiento finalizado (I=0, O=30, R=30, W=30, U=0, E=0)
+2026/12/05 00:11:13 - Salida  tratamiento medicamento.0 - Procesamiento finalizado (I=0, O=211, R=211, W=211, U=0, E=0)
+2026/12/05 00:11:13 - Salida Tabla intervencion.0 - Procesamiento finalizado (I=0, O=60, R=60, W=60, U=0, E=0)
+2026/12/05 00:11:13 - Salida Tabla medicamento.0 - Procesamiento finalizado (I=0, O=20, R=20, W=20, U=0, E=0)
+2026/12/05 00:11:13 - Salida diagnostico.0 - Procesamiento finalizado (I=0, O=121, R=121, W=121, U=0, E=0)
+2026/12/05 00:11:13 - Salida  tratamiento.0 - Procesamiento finalizado (I=0, O=120, R=120, W=120, U=0, E=0)
+2026/12/05 00:11:14 - Salida  facturacion.0 - Procesamiento finalizado (I=0, O=301, R=301, W=301, U=0, E=0)
+2026/12/05 00:11:14 - job_01_carga_inicial - Starting entry [Extraer archivos]
+2026/12/05 00:11:14 - trans_02_extraer_archivos - Iniciado despacho de la transformaci�n [trans_02_extraer_archivos]
+2026/12/05 00:11:15 - OUT_ historias.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:16 - OUT_Polizas.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:16 - OUT_Epidemiologia.0 - Connected to database [supabase_SWH] (commit=1000)
+2026/12/05 00:11:16 - IN_Polizas.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/POLIZAS_DE_SEGUROS.csv
+2026/12/05 00:11:16 - IN_historias.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/HISTORIAS_MEDICAS.csv
+2026/12/05 00:11:16 - IN_Epidemiologia.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/EPIDEMIOLOGIA.txt
+2026/12/05 00:11:16 - IN_Epidemiologia.0 - Procesamiento finalizado (I=8, O=0, R=0, W=7, U=1, E=0)
+2026/12/05 00:11:16 - IN_Polizas.0 - Procesamiento finalizado (I=31, O=0, R=0, W=30, U=1, E=0)
+2026/12/05 00:11:16 - Normalizar_Epidemiologia.0 - Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2026/12/05 00:11:16 - IN_historias.0 - Procesamiento finalizado (I=27, O=0, R=0, W=26, U=1, E=0)
+2026/12/05 00:11:16 - Filtrar filas.0 - Procesamiento finalizado (I=0, O=0, R=30, W=26, U=0, E=0)
+2026/12/05 00:11:16 - Secuencia_Epidemiologia.0 - Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2026/12/05 00:11:16 - Añadir secuencia .0 - Procesamiento finalizado (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:16 - Campos_Epidemiologia.0 - Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2026/12/05 00:11:16 - Replace in string.0 - Procesamiento finalizado (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:16 - quitar Campos.0 - Procesamiento finalizado (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:16 - formatear fecha .0 - Procesamiento finalizado (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:16 - Añadir secuencia.0 - Procesamiento finalizado (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:16 - Selecciona/Renombra valores.0 - Procesamiento finalizado (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:16 - OUT_Polizas.0 - Procesamiento finalizado (I=0, O=26, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:17 - OUT_Epidemiologia.0 - Procesamiento finalizado (I=0, O=7, R=7, W=7, U=0, E=0)
+2026/12/05 00:11:17 - OUT_ historias.0 - Procesamiento finalizado (I=0, O=26, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:17 - job_01_carga_inicial - Starting entry [Limpiar y registrar calidad]
+2026/12/05 00:11:17 - trans_03_limpieza_y_calidad - Iniciado despacho de la transformaci�n [trans_03_limpieza_y_calidad]
+2026/12/05 00:11:26 - Leer polizas para rechazos.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/POLIZAS_DE_SEGUROS.csv
+2026/12/05 00:11:26 - Normalizar staging.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2026/12/05 00:11:26 - Leer polizas para rechazos.0 - Procesamiento finalizado (I=31, O=0, R=0, W=30, U=1, E=0)
+2026/12/05 00:11:26 - Detectar cedula vacia.0 - Procesamiento finalizado (I=0, O=0, R=30, W=30, U=0, E=0)
+2026/12/05 00:11:26 - Registrar linea vacia.0 - Procesamiento finalizado (I=0, O=0, R=4, W=4, U=0, E=0)
+2026/12/05 00:11:26 - Descartar fila valida.0 - Procesamiento finalizado (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:11:27 - Normalizar staging.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:11:28 - Guardar rechazo.0 - Finished reading query, closing connection.
+2026/12/05 00:11:28 - Guardar rechazo.0 - Procesamiento finalizado (I=0, O=0, R=4, W=4, U=0, E=0)
+2026/12/05 00:11:28 - job_01_carga_inicial - Starting entry [Cargar dimensiones]
+2026/12/05 00:11:28 - trans_04_dimensiones - Iniciado despacho de la transformaci�n [trans_04_dimensiones]
+2026/12/05 00:11:34 - Cargar 15 dimensiones.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2026/12/05 00:11:34 - Cargar 15 dimensiones.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:11:34 - job_01_carga_inicial - Starting entry [Cargar hechos]
+2026/12/05 00:11:34 - trans_05_hechos - Iniciado despacho de la transformaci�n [trans_05_hechos]
+2026/12/05 00:11:38 - Cargar seis tablas de hechos.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2026/12/05 00:11:38 - Cargar seis tablas de hechos.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:11:38 - job_01_carga_inicial - Starting entry [Cargar puentes]
+2026/12/05 00:11:38 - trans_06_puentes - Iniciado despacho de la transformaci�n [trans_06_puentes]
+2026/12/05 00:11:40 - Cargar tres tablas puente.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2026/12/05 00:11:40 - Cargar tres tablas puente.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:11:40 - job_01_carga_inicial - Starting entry [Reporte de calidad]
+2026/12/05 00:11:40 - trans_07_reporte_calidad - Iniciado despacho de la transformaci�n [trans_07_reporte_calidad]
+2026/12/05 00:11:43 - Registrar calidad y cerrar ejecucion.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2026/12/05 00:11:43 - Registrar calidad y cerrar ejecucion.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:11:43 - Consultar metricas de calidad.0 - Finished reading query, closing connection
+2026/12/05 00:11:43 - Escribir reporte CSV.0 - Procesamiento finalizado (I=0, O=42, R=41, W=41, U=0, E=0)
+2026/12/05 00:11:43 - Consultar metricas de calidad.0 - Procesamiento finalizado (I=41, O=0, R=0, W=41, U=0, E=0)
+2026/12/05 00:11:43 - job_01_carga_inicial - Starting entry [Actualizar marca de agua]
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Actualizar marca de agua] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Reporte de calidad] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Cargar puentes] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Cargar hechos] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Cargar dimensiones] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Limpiar y registrar calidad] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Extraer archivos] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Extraer OLTP] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Limpiar datos de negocio DWH] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Finished job entry [Iniciar control inicial] (result=[true])
+2026/12/05 00:11:46 - job_01_carga_inicial - Job execution finished
+2026/12/05 00:11:46 - Spoon - Trabajo ha terminado.

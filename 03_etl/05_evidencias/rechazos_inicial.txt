@@ -1,0 +1,4 @@
+1|POLIZAS||CEDULA_VACIA|;;;;;;;;;;;
+1|POLIZAS||CEDULA_VACIA|;;;;;;;;;;;
+1|POLIZAS||CEDULA_VACIA|;;;;;;;;;;;
+1|POLIZAS||CEDULA_VACIA|;;;;;;;;;;;

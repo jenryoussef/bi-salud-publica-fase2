@@ -1,0 +1,51 @@
+2026/12/05 00:03:32 - Kitchen - Logging is at level : Basic
+2026/12/05 00:03:32 - Kitchen - Start of run.
+2026/12/05 00:03:34 - job_02_carga_incremental - Start of job execution
+2026/12/05 00:03:34 - job_02_carga_incremental - Starting entry [Iniciar control incremental]
+2026/12/05 00:03:36 - job_02_carga_incremental - Starting entry [Extraer facturas cambiadas]
+2026/12/05 00:03:36 - trans_08_facturacion_incremental - Dispatching started for transformation [trans_08_facturacion_incremental]
+2026/12/05 00:03:39 - Extraer facturas nuevas y modificadas.0 - Finished reading query, closing connection.
+2026/12/05 00:03:39 - Extraer facturas nuevas y modificadas.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:03:39 - job_02_carga_incremental - Starting entry [Limpiar y registrar calidad]
+2026/12/05 00:03:39 - trans_03_limpieza_y_calidad - Dispatching started for transformation [trans_03_limpieza_y_calidad]
+2026/12/05 00:03:48 - Normalizar staging.0 - Finished reading query, closing connection.
+2026/12/05 00:03:48 - Leer polizas para rechazos.0 - Opening file: file:///home/gerhardcastro/Escritorio/bi-salud-publica-fase2/03_etl/fuentes/POLIZAS_DE_SEGUROS.csv
+2026/12/05 00:03:48 - Leer polizas para rechazos.0 - Finished processing (I=31, O=0, R=0, W=30, U=1, E=0)
+2026/12/05 00:03:48 - Detectar cedula vacia.0 - Finished processing (I=0, O=0, R=30, W=30, U=0, E=0)
+2026/12/05 00:03:48 - Registrar linea vacia.0 - Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2026/12/05 00:03:48 - Descartar fila valida.0 - Finished processing (I=0, O=0, R=26, W=26, U=0, E=0)
+2026/12/05 00:03:49 - Normalizar staging.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:03:50 - Guardar rechazo.0 - Finished reading query, closing connection.
+2026/12/05 00:03:50 - Guardar rechazo.0 - Finished processing (I=0, O=0, R=4, W=4, U=0, E=0)
+2026/12/05 00:03:50 - job_02_carga_incremental - Starting entry [Cargar dimensiones]
+2026/12/05 00:03:50 - trans_04_dimensiones - Dispatching started for transformation [trans_04_dimensiones]
+2026/12/05 00:03:55 - Cargar 15 dimensiones.0 - Finished reading query, closing connection.
+2026/12/05 00:03:55 - Cargar 15 dimensiones.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:03:55 - job_02_carga_incremental - Starting entry [Cargar hechos]
+2026/12/05 00:03:55 - trans_05_hechos - Dispatching started for transformation [trans_05_hechos]
+2026/12/05 00:03:58 - Cargar seis tablas de hechos.0 - Finished reading query, closing connection.
+2026/12/05 00:03:59 - Cargar seis tablas de hechos.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:03:59 - job_02_carga_incremental - Starting entry [Cargar puentes]
+2026/12/05 00:03:59 - trans_06_puentes - Dispatching started for transformation [trans_06_puentes]
+2026/12/05 00:04:01 - Cargar tres tablas puente.0 - Finished reading query, closing connection.
+2026/12/05 00:04:01 - Cargar tres tablas puente.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:04:01 - job_02_carga_incremental - Starting entry [Reporte de calidad]
+2026/12/05 00:04:01 - trans_07_reporte_calidad - Dispatching started for transformation [trans_07_reporte_calidad]
+2026/12/05 00:04:03 - Registrar calidad y cerrar ejecucion.0 - Finished reading query, closing connection.
+2026/12/05 00:04:04 - Registrar calidad y cerrar ejecucion.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/05 00:04:04 - Consultar metricas de calidad.0 - Finished reading query, closing connection
+2026/12/05 00:04:04 - Escribir reporte CSV.0 - Finished processing (I=0, O=42, R=41, W=41, U=0, E=0)
+2026/12/05 00:04:04 - Consultar metricas de calidad.0 - Finished processing (I=41, O=0, R=0, W=41, U=0, E=0)
+2026/12/05 00:04:04 - job_02_carga_incremental - Starting entry [Actualizar marca de agua]
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Actualizar marca de agua] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Reporte de calidad] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Cargar puentes] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Cargar hechos] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Cargar dimensiones] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Limpiar y registrar calidad] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Extraer facturas cambiadas] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Finished job entry [Iniciar control incremental] (result=[true])
+2026/12/05 00:04:06 - job_02_carga_incremental - Job execution finished
+2026/12/05 00:04:06 - Kitchen - Finished!
+2026/12/05 00:04:06 - Kitchen - Start=2026/12/05 00:03:34.334, Stop=2026/12/05 00:04:06.929
+2026/12/05 00:04:06 - Kitchen - Processing ended after 32 seconds.

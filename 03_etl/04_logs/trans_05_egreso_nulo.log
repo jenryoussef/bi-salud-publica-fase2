@@ -1,0 +1,10 @@
+2026/12/04 23:49:30 - Pan - Logging is at level : Basic
+2026/12/04 23:49:30 - Pan - Start of run.
+2026/12/04 23:49:30 - trans_05_hechos - Dispatching started for transformation [trans_05_hechos]
+2026/12/04 23:49:34 - Cargar seis tablas de hechos.0 - Finished reading query, closing connection.
+2026/12/04 23:49:35 - Cargar seis tablas de hechos.0 - Finished processing (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/04 23:49:35 - Pan - Finished!
+2026/12/04 23:49:35 - Pan - Start=2026/12/04 23:49:30.724, Stop=2026/12/04 23:49:35.147
+2026/12/04 23:49:35 - Pan - Processing ended after 4 seconds.
+2026/12/04 23:49:35 - trans_05_hechos -  
+2026/12/04 23:49:35 - trans_05_hechos - Step Cargar seis tablas de hechos.0 ended successfully, processed 1 lines. ( 0 lines/s)

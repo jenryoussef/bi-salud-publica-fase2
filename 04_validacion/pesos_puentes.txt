@@ -1,0 +1,6 @@
+         puente          | hechos_con_puente | minimo | maximo | pesos_invalidos 
+-------------------------+-------------------+--------+--------+-----------------
+ intervencion_medico     |                60 | 1.0000 | 1.0000 |               0
+ intervencion_personal   |                60 | 0.9999 | 1.0000 |               0
+ tratamiento_medicamento |               120 | 0.9999 | 1.0000 |               0
+(3 rows)

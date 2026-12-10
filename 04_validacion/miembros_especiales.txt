@@ -1,0 +1,15 @@
+dim_area|2
+dim_diagnostico|2
+dim_estado_factura|2
+dim_historia_medica|2
+dim_intervencion|2
+dim_medicamento|2
+dim_medico|2
+dim_paciente|2
+dim_personal_sanit|2
+dim_poliza|2
+dim_proveedor|2
+dim_registro_epidemiologico|2
+dim_riesgo|2
+dim_tipo_servicio|2
+dim_tratamiento|2

@@ -791,7 +791,7 @@ order by r.id_realiza;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>416</xloc>
+      <xloc>944</xloc>
       <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
@@ -998,7 +998,7 @@ order by r.id_registro;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>288</xloc>
+      <xloc>608</xloc>
       <yloc>272</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1437,7 +1437,7 @@ order by f.numero_factura;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>32</xloc>
+      <xloc>144</xloc>
       <yloc>208</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1552,7 +1552,7 @@ order by im.id_interv_realizada, im.ci_medico;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>416</xloc>
+      <xloc>944</xloc>
       <yloc>16</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1666,7 +1666,7 @@ order by ip.id_interv_realizada, ip.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>416</xloc>
+      <xloc>944</xloc>
       <yloc>80</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1991,7 +1991,7 @@ order by p.id_prescripcion;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>416</xloc>
+      <xloc>944</xloc>
       <yloc>208</yloc>
       <draw>Y</draw>
     </GUI>
@@ -2126,7 +2126,7 @@ order by p.id_prescripcion, a.id_medicina;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>48</xloc>
+      <xloc>112</xloc>
       <yloc>272</yloc>
       <draw>Y</draw>
     </GUI>
@@ -2285,7 +2285,7 @@ order by a.id_area;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>208</xloc>
+      <xloc>448</xloc>
       <yloc>80</yloc>
       <draw>Y</draw>
     </GUI>
@@ -2482,7 +2482,7 @@ order by origen, codigo;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>32</xloc>
+      <xloc>80</xloc>
       <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
@@ -2907,7 +2907,7 @@ order by ir.id_interv_realizada;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>208</xloc>
+      <xloc>592</xloc>
       <yloc>208</yloc>
       <draw>Y</draw>
     </GUI>
@@ -3384,7 +3384,7 @@ order by m.id_medicina;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>208</xloc>
+      <xloc>448</xloc>
       <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
@@ -3775,7 +3775,7 @@ order by m.ci_medico;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>32</xloc>
+      <xloc>80</xloc>
       <yloc>80</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4198,7 +4198,7 @@ order by p.ci_pac;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>32</xloc>
+      <xloc>80</xloc>
       <yloc>16</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4575,7 +4575,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>208</xloc>
+      <xloc>448</xloc>
       <yloc>16</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4619,7 +4619,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>400</xloc>
+      <xloc>800</xloc>
       <yloc>272</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4663,7 +4663,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>112</xloc>
+      <xloc>368</xloc>
       <yloc>208</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4707,7 +4707,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>528</xloc>
+      <xloc>1168</xloc>
       <yloc>80</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4751,7 +4751,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>528</xloc>
+      <xloc>1120</xloc>
       <yloc>208</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4795,7 +4795,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>176</xloc>
+      <xloc>384</xloc>
       <yloc>272</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4839,7 +4839,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>688</xloc>
       <yloc>80</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4883,7 +4883,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>112</xloc>
+      <xloc>256</xloc>
       <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4927,7 +4927,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>784</xloc>
       <yloc>208</yloc>
       <draw>Y</draw>
     </GUI>
@@ -4971,7 +4971,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>688</xloc>
       <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
@@ -5015,7 +5015,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>112</xloc>
+      <xloc>256</xloc>
       <yloc>80</yloc>
       <draw>Y</draw>
     </GUI>
@@ -5059,7 +5059,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>112</xloc>
+      <xloc>256</xloc>
       <yloc>16</yloc>
       <draw>Y</draw>
     </GUI>
@@ -5103,7 +5103,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>304</xloc>
+      <xloc>688</xloc>
       <yloc>16</yloc>
       <draw>Y</draw>
     </GUI>
@@ -5147,7 +5147,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>528</xloc>
+      <xloc>1168</xloc>
       <yloc>144</yloc>
       <draw>Y</draw>
     </GUI>
@@ -5191,7 +5191,7 @@ order by ps.ci_personal;</sql>
       </output>
     </remotesteps>
     <GUI>
-      <xloc>528</xloc>
+      <xloc>1168</xloc>
       <yloc>16</yloc>
       <draw>Y</draw>
     </GUI>

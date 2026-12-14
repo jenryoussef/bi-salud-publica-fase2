@@ -536,8 +536,8 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>368</xloc>
-      <yloc>240</yloc>
+      <xloc>400</xloc>
+      <yloc>208</yloc>
       <draw>Y</draw>
     </GUI>
   </step>
@@ -592,7 +592,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>208</xloc>
+      <xloc>256</xloc>
       <yloc>304</yloc>
       <draw>Y</draw>
     </GUI>
@@ -626,7 +626,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>480</xloc>
+      <xloc>608</xloc>
       <yloc>304</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1251,7 +1251,7 @@ UPDATE staging.stg_ext_historias_medicas SET presion_sistolica = CASE WHEN tensi
       </output>
     </remotesteps>
     <GUI>
-      <xloc>384</xloc>
+      <xloc>448</xloc>
       <yloc>304</yloc>
       <draw>Y</draw>
     </GUI>
